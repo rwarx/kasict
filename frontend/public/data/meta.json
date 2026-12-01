@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-30T10:26:56.343829",
+  "updated_at": "2026-12-01T12:07:40.562321",
   "groups_count": 59,
   "replacement_dates": [
-    "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
   ],
   "duties": [
     {
@@ -41,9 +41,8 @@
   "zamena_url": "https://kasict.ru/students/schedule/files/zamena1.htm",
   "parse_report": {
     "blocks_found": 2,
-    "rows_total": 130,
-    "duty_rows_skipped": 2,
-    "cabinets_entries": 5,
+    "rows_total": 140,
+    "cabinets_entries": 6,
     "duty_rows_raw": 12,
     "duty_rows": 6,
     "duty_dates": [
@@ -64,8 +63,8 @@
     ],
     "blocks": 2,
     "rows_by_date": {
-      "2026-11-30": 58,
-      "2026-12-01": 72
+      "2026-12-01": 72,
+      "2026-12-02": 68
     },
     "groups_fixed": 0,
     "groups_without_schedule": [
