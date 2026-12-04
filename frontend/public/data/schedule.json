@@ -2144,12 +2144,12 @@
           "odd": {
             "subject": "хим.",
             "teacher": "Никонорова",
-            "classroom": ""
+            "classroom": "118"
           },
           "even": {
             "subject": "хим.",
             "teacher": "Никонорова",
-            "classroom": ""
+            "classroom": "118"
           }
         },
         "2": {
@@ -8922,28 +8922,28 @@
         }
       }
     },
-    "ИС 23-2": {
+    "ИС 23-1": {
       "0": {
         "1": {
           "odd": {
-            "subject": "итпс",
+            "subject": "ркис",
             "teacher": "Горячев",
             "classroom": "402"
           },
           "even": {
-            "subject": "итпс",
+            "subject": "ркис",
             "teacher": "Горячев",
             "classroom": "402"
           }
         },
         "2": {
           "odd": {
-            "subject": "итпс",
+            "subject": "ркис",
             "teacher": "Горячев",
             "classroom": "402"
           },
           "even": {
-            "subject": "итпс",
+            "subject": "ркис",
             "teacher": "Горячев",
             "classroom": "402"
           }
@@ -8962,212 +8962,200 @@
         }
       },
       "1": {
-        "1": {
-          "odd": {
-            "subject": "ркис",
-            "teacher": "Горячев",
-            "classroom": "402"
-          },
-          "even": {
-            "subject": "ркис",
-            "teacher": "Горячев",
-            "classroom": "402"
-          }
-        },
         "2": {
           "odd": {
-            "subject": "ркис",
-            "teacher": "Горячев",
-            "classroom": "402"
+            "subject": "тис",
+            "teacher": "Качалкова",
+            "classroom": "ДО"
           },
           "even": {
-            "subject": "ркис",
-            "teacher": "Горячев",
-            "classroom": "402"
+            "subject": "тис",
+            "teacher": "Качалкова",
+            "classroom": "ДО"
           }
         },
         "3": {
           "odd": {
             "subject": "тис",
             "teacher": "Качалкова",
-            "classroom": "301"
+            "classroom": "ДО"
           },
           "even": {
             "subject": "тис",
             "teacher": "Качалкова",
-            "classroom": "301"
+            "classroom": "ДО"
           }
         },
         "4": {
           "odd": {
             "subject": "тис",
             "teacher": "Качалкова",
-            "classroom": "301"
+            "classroom": "ДО"
           },
           "even": {
             "subject": "тис",
             "teacher": "Качалкова",
-            "classroom": "301"
+            "classroom": "ДО"
           }
         }
       },
       "2": {
         "2": {
           "odd": {
-            "subject": "ркис",
-            "teacher": "Горячев",
-            "classroom": "402"
+            "subject": "тис",
+            "teacher": "Качалкова",
+            "classroom": "ДО"
           },
           "even": {
-            "subject": "ркис",
-            "teacher": "Горячев",
-            "classroom": "402"
+            "subject": "тис",
+            "teacher": "Качалкова",
+            "classroom": "ДО"
           }
         },
         "3": {
           "odd": {
-            "subject": "ркис",
-            "teacher": "Горячев",
-            "classroom": "402"
+            "subject": "тис",
+            "teacher": "Качалкова",
+            "classroom": "ДО"
           },
           "even": {
-            "subject": "ркис",
-            "teacher": "Горячев",
-            "classroom": "402"
+            "subject": "тис",
+            "teacher": "Качалкова",
+            "classroom": "ДО"
           }
         },
         "4": {
           "odd": {
-            "subject": "уфис",
-            "teacher": "Климова",
-            "classroom": "415"
+            "subject": "итпс",
+            "teacher": "Горячев",
+            "classroom": "402"
           },
           "even": {
-            "subject": "уфис",
-            "teacher": "Климова",
-            "classroom": "415"
+            "subject": "итпс",
+            "teacher": "Горячев",
+            "classroom": "402"
           }
         },
         "5": {
           "odd": {
-            "subject": "уфис",
-            "teacher": "Климова",
-            "classroom": "415"
+            "subject": "итпс",
+            "teacher": "Горячев",
+            "classroom": "402"
           },
           "even": {
-            "subject": "уфис",
-            "teacher": "Климова",
-            "classroom": "415"
+            "subject": "итпс",
+            "teacher": "Горячев",
+            "classroom": "402"
+          }
+        },
+        "6": {
+          "odd": {
+            "subject": "кл.час. \"Разг. о важн\"",
+            "teacher": "Титова",
+            "classroom": "214"
+          },
+          "even": {
+            "subject": "кл.час. \"Разг. о важн\"",
+            "teacher": "Титова",
+            "classroom": "214"
           }
         }
       },
       "3": {
         "1": {
           "odd": {
-            "subject": "пдис",
-            "teacher": "Куранова",
-            "classroom": "415"
+            "subject": "итпс",
+            "teacher": "Горячев",
+            "classroom": "402"
           },
           "even": {
-            "subject": "пдис",
-            "teacher": "Куранова",
-            "classroom": "415"
+            "subject": "итпс",
+            "teacher": "Горячев",
+            "classroom": "402"
           }
         },
         "2": {
           "odd": {
-            "subject": "пдис",
-            "teacher": "Куранова",
-            "classroom": "415"
+            "subject": "итпс",
+            "teacher": "Горячев",
+            "classroom": "402"
           },
           "even": {
-            "subject": "пдис",
-            "teacher": "Куранова",
-            "classroom": "415"
+            "subject": "итпс",
+            "teacher": "Горячев",
+            "classroom": "402"
           }
         },
         "3": {
           "odd": {
-            "subject": "ркис",
-            "teacher": "Горячев",
-            "classroom": "402"
+            "subject": "пдис",
+            "teacher": "Куранова",
+            "classroom": "415"
           },
           "even": {
-            "subject": "ркис",
-            "teacher": "Горячев",
-            "classroom": "402"
+            "subject": "пдис",
+            "teacher": "Куранова",
+            "classroom": "415"
           }
         },
         "4": {
           "odd": {
-            "subject": "ркис",
-            "teacher": "Горячев",
-            "classroom": "402"
-          },
-          "even": {
-            "subject": "ркис",
-            "teacher": "Горячев",
-            "classroom": "402"
-          }
-        },
-        "5": {
-          "odd": {
-            "subject": "кл.час. \"Разг. о важн\"",
+            "subject": "пдис",
             "teacher": "Куранова",
             "classroom": "415"
           },
           "even": {
-            "subject": "кл.час. \"Разг. о важн\"",
+            "subject": "пдис",
             "teacher": "Куранова",
             "classroom": "415"
-          }
-        },
-        "6": {
-          "odd": {
-            "subject": "",
-            "teacher": "",
-            "classroom": "402"
-          },
-          "even": {
-            "subject": "",
-            "teacher": "",
-            "classroom": "402"
           }
         }
       },
       "4": {
-        "4": {
+        "3": {
           "odd": {
-            "subject": "ркис",
+            "subject": "итпс",
             "teacher": "Горячев",
             "classroom": "402"
           },
           "even": {
-            "subject": "ркис",
+            "subject": "итпс",
+            "teacher": "Горячев",
+            "classroom": "402"
+          }
+        },
+        "4": {
+          "odd": {
+            "subject": "итпс",
+            "teacher": "Горячев",
+            "classroom": "402"
+          },
+          "even": {
+            "subject": "итпс",
             "teacher": "Горячев",
             "classroom": "402"
           }
         },
         "5": {
           "odd": {
-            "subject": "ркис",
+            "subject": "итпс",
             "teacher": "Горячев",
             "classroom": "402"
           },
           "even": {
-            "subject": "ркис",
+            "subject": "итпс",
             "teacher": "Горячев",
             "classroom": "402"
           }
         },
         "6": {
           "odd": {
-            "subject": "ркис",
+            "subject": "итпс",
             "teacher": "Горячев",
             "classroom": "402"
           },
           "even": {
-            "subject": "ркис",
+            "subject": "итпс",
             "teacher": "Горячев",
             "classroom": "402"
           }
@@ -11428,153 +11416,153 @@
         },
         "3": {
           "odd": {
-            "subject": "тдо",
-            "teacher": "Волостныз",
-            "classroom": "113"
+            "subject": "ото",
+            "teacher": "Алпеев",
+            "classroom": "маст."
           },
           "even": {
-            "subject": "тдо",
-            "teacher": "Волостныз",
-            "classroom": "113"
+            "subject": "ото",
+            "teacher": "Алпеев",
+            "classroom": "маст."
           }
         },
         "4": {
           "odd": {
-            "subject": "физ-ра",
-            "teacher": "Фомичев",
-            "classroom": "004"
+            "subject": "оппр",
+            "teacher": "Вахрамеев",
+            "classroom": "114"
           },
           "even": {
-            "subject": "физ-ра",
-            "teacher": "Фомичев",
-            "classroom": "004"
+            "subject": "оппр",
+            "teacher": "Вахрамеев",
+            "classroom": "114"
           }
         },
         "5": {
           "odd": {
-            "subject": "уат",
-            "teacher": "Алпеев",
-            "classroom": "маст."
+            "subject": "оппр",
+            "teacher": "Вахрамеев",
+            "classroom": "114"
           },
           "even": {
-            "subject": "уат",
-            "teacher": "Алпеев",
-            "classroom": "маст."
+            "subject": "оппр",
+            "teacher": "Вахрамеев",
+            "classroom": "114"
           }
         },
         "6": {
           "odd": {
-            "subject": "уат",
-            "teacher": "Алпеев",
-            "classroom": "маст."
+            "subject": "оппр",
+            "teacher": "Вахрамеев",
+            "classroom": "114"
           },
           "even": {
-            "subject": "уат",
-            "teacher": "Алпеев",
-            "classroom": "маст."
+            "subject": "оппр",
+            "teacher": "Вахрамеев",
+            "classroom": "114"
           }
         }
       },
       "1": {
         "1": {
           "odd": {
-            "subject": "тдо",
-            "teacher": "Волостныз",
-            "classroom": "113"
+            "subject": "уат",
+            "teacher": "Алпеев",
+            "classroom": "ДО"
           },
           "even": {
-            "subject": "тдо",
-            "teacher": "Волостныз",
-            "classroom": "113"
+            "subject": "уат",
+            "teacher": "Алпеев",
+            "classroom": "ДО"
           }
         },
         "2": {
           "odd": {
-            "subject": "тдо",
-            "teacher": "Волостныз",
-            "classroom": "113"
+            "subject": "уат",
+            "teacher": "Алпеев",
+            "classroom": "маст."
           },
           "even": {
-            "subject": "тдо",
-            "teacher": "Волостныз",
-            "classroom": "113"
+            "subject": "уат",
+            "teacher": "Алпеев",
+            "classroom": "маст."
           }
         },
         "3": {
           "odd": {
-            "subject": "тдо",
-            "teacher": "Волостныз",
-            "classroom": "113"
+            "subject": "уат",
+            "teacher": "Алпеев",
+            "classroom": "маст."
           },
           "even": {
-            "subject": "тдо",
-            "teacher": "Волостныз",
-            "classroom": "113"
+            "subject": "уат",
+            "teacher": "Алпеев",
+            "classroom": "маст."
           }
         },
         "4": {
           "odd": {
-            "subject": "тдо",
-            "teacher": "Волостныз",
-            "classroom": "113"
+            "subject": "",
+            "teacher": "",
+            "classroom": "221"
           },
           "even": {
-            "subject": "тдо",
-            "teacher": "Волостныз",
-            "classroom": "113"
-          }
-        },
-        "5": {
-          "odd": {
-            "subject": "кл.час \"Разг. о важн.\"",
-            "teacher": "Волостныз",
-            "classroom": "113"
-          },
-          "even": {
-            "subject": "кл.час \"Разг. о важн.\"",
-            "teacher": "Волостныз",
-            "classroom": "113"
+            "subject": "",
+            "teacher": "",
+            "classroom": "221"
           }
         }
       },
       "2": {
         "1": {
           "odd": {
-            "subject": "пип",
-            "teacher": "Харитонова",
-            "classroom": "420"
+            "subject": "кл.час \"Разг. о важн.\"",
+            "teacher": "Волостных",
+            "classroom": "113"
           },
           "even": {
-            "subject": "пип",
-            "teacher": "Харитонова",
-            "classroom": "420"
+            "subject": "кл.час \"Разг. о важн.\"",
+            "teacher": "Волостных",
+            "classroom": "113"
           }
         },
         "2": {
           "odd": {
-            "subject": "пип",
-            "teacher": "Харитонова",
-            "classroom": "420"
-          },
-          "even": {
-            "subject": "пип",
-            "teacher": "Харитонова",
-            "classroom": "420"
-          }
-        },
-        "3": {
-          "odd": {
-            "subject": "уат",
+            "subject": "ото",
             "teacher": "Алпеев",
             "classroom": "маст."
           },
           "even": {
-            "subject": "уат",
+            "subject": "ото",
+            "teacher": "Алпеев",
+            "classroom": "маст."
+          }
+        },
+        "3": {
+          "odd": {
+            "subject": "ото",
+            "teacher": "Алпеев",
+            "classroom": "маст."
+          },
+          "even": {
+            "subject": "ото",
             "teacher": "Алпеев",
             "classroom": "маст."
           }
         },
         "4": {
+          "odd": {
+            "subject": "уат",
+            "teacher": "Алпеев",
+            "classroom": "маст."
+          },
+          "even": {
+            "subject": "уат",
+            "teacher": "Алпеев",
+            "classroom": "маст."
+          }
+        },
+        "5": {
           "odd": {
             "subject": "уат",
             "teacher": "Алпеев",
@@ -11590,88 +11578,88 @@
       "3": {
         "1": {
           "odd": {
-            "subject": "",
-            "teacher": "",
-            "classroom": "114"
+            "subject": "уат",
+            "teacher": "Алпеев",
+            "classroom": "ДО"
           },
           "even": {
-            "subject": "",
-            "teacher": "",
-            "classroom": "114"
+            "subject": "уат",
+            "teacher": "Алпеев",
+            "classroom": "ДО"
+          }
+        },
+        "2": {
+          "odd": {
+            "subject": "ин.яз.",
+            "teacher": "Карпова",
+            "classroom": "407"
+          },
+          "even": {
+            "subject": "ин.яз.",
+            "teacher": "Карпова",
+            "classroom": "407"
+          }
+        },
+        "3": {
+          "odd": {
+            "subject": "пип",
+            "teacher": "Харитонова",
+            "classroom": "420"
+          },
+          "even": {
+            "subject": "пип",
+            "teacher": "Харитонова",
+            "classroom": "420"
           }
         },
         "4": {
           "odd": {
-            "subject": "ин.яз.",
-            "teacher": "Карпова",
-            "classroom": "407"
+            "subject": "пип",
+            "teacher": "Харитонова",
+            "classroom": "420"
           },
           "even": {
-            "subject": "ин.яз.",
-            "teacher": "Карпова",
-            "classroom": "407"
-          }
-        },
-        "5": {
-          "odd": {
-            "subject": "тэд",
-            "teacher": "Вахрамеев",
-            "classroom": "114"
-          },
-          "even": {
-            "subject": "тэд",
-            "teacher": "Вахрамеев",
-            "classroom": "114"
-          }
-        },
-        "6": {
-          "odd": {
-            "subject": "тэд",
-            "teacher": "Вахрамеев",
-            "classroom": "114"
-          },
-          "even": {
-            "subject": "тэд",
-            "teacher": "Вахрамеев",
-            "classroom": "114"
+            "subject": "пип",
+            "teacher": "Харитонова",
+            "classroom": "420"
           }
         }
       },
       "4": {
         "4": {
           "odd": {
-            "subject": "оппр",
-            "teacher": "Вахрамеев",
-            "classroom": "114"
+            "subject": "пип",
+            "teacher": "Харитонова",
+            "classroom": "420"
           },
           "even": {
-            "subject": "оппр",
-            "teacher": "Вахрамеев",
-            "classroom": "114"
+            "subject": "пип",
+            "teacher": "Харитонова",
+            "classroom": "420"
           }
         },
         "5": {
           "odd": {
-            "subject": "оппр",
-            "teacher": "Вахрамеев",
-            "classroom": "114"
+            "subject": "пип",
+            "teacher": "Харитонова",
+            "classroom": "420"
           },
           "even": {
-            "subject": "оппр",
-            "teacher": "Вахрамеев",
-            "classroom": "114"
+            "subject": "пип",
+            "teacher": "Харитонова",
+            "classroom": "420"
           }
         },
         "6": {
           "odd": {
-            "subject": "оппр",
-            "teacher": "Вахрамеев",
-            "classroom": "114"
+            "subject": "пип",
+            "teacher": "Харитонова",
+            "classroom": "420"
           },
           "even": {
-            "subject": "оппр",
-            "teacher": "Вахрамеев",
-            "classroom": "114"
+            "subject": "пип",
+            "teacher": "Харитонова",
+            "classroom": "420"
           }
         }
       }
@@ -13838,6 +13826,270 @@
         }
       }
     },
+    "ИС 23-2": {
+      "0": {
+        "3": {
+          "odd": {
+            "subject": "уфис",
+            "teacher": "Климова",
+            "classroom": "214"
+          },
+          "even": {
+            "subject": "уфис",
+            "teacher": "Климова",
+            "classroom": "214"
+          }
+        },
+        "4": {
+          "odd": {
+            "subject": "итпс",
+            "teacher": "Горячев",
+            "classroom": "402"
+          },
+          "even": {
+            "subject": "итпс",
+            "teacher": "Горячев",
+            "classroom": "402"
+          }
+        },
+        "5": {
+          "odd": {
+            "subject": "итпс",
+            "teacher": "Горячев",
+            "classroom": "402"
+          },
+          "even": {
+            "subject": "итпс",
+            "teacher": "Горячев",
+            "classroom": "402"
+          }
+        },
+        "6": {
+          "odd": {
+            "subject": "итпс",
+            "teacher": "Горячев",
+            "classroom": "402"
+          },
+          "even": {
+            "subject": "итпс",
+            "teacher": "Горячев",
+            "classroom": "402"
+          }
+        }
+      },
+      "1": {
+        "4": {
+          "odd": {
+            "subject": "итпс",
+            "teacher": "Горячев",
+            "classroom": "402"
+          },
+          "even": {
+            "subject": "итпс",
+            "teacher": "Горячев",
+            "classroom": "402"
+          }
+        },
+        "5": {
+          "odd": {
+            "subject": "иптс",
+            "teacher": "Горячев",
+            "classroom": "402"
+          },
+          "even": {
+            "subject": "иптс",
+            "teacher": "Горячев",
+            "classroom": "402"
+          }
+        },
+        "6": {
+          "odd": {
+            "subject": "иптс",
+            "teacher": "Горячев",
+            "classroom": "402"
+          },
+          "even": {
+            "subject": "иптс",
+            "teacher": "Горячев",
+            "classroom": "402"
+          }
+        }
+      },
+      "2": {
+        "2": {
+          "odd": {
+            "subject": "итпс",
+            "teacher": "Горячев",
+            "classroom": "402"
+          },
+          "even": {
+            "subject": "итпс",
+            "teacher": "Горячев",
+            "classroom": "402"
+          }
+        },
+        "3": {
+          "odd": {
+            "subject": "итпс",
+            "teacher": "Горячев",
+            "classroom": "402"
+          },
+          "even": {
+            "subject": "итпс",
+            "teacher": "Горячев",
+            "classroom": "402"
+          }
+        },
+        "4": {
+          "odd": {
+            "subject": "тис",
+            "teacher": "Качалкова",
+            "classroom": "ДО"
+          },
+          "even": {
+            "subject": "тис",
+            "teacher": "Качалкова",
+            "classroom": "ДО"
+          }
+        },
+        "5": {
+          "odd": {
+            "subject": "тис",
+            "teacher": "Качалкова",
+            "classroom": "ДО"
+          },
+          "even": {
+            "subject": "тис",
+            "teacher": "Качалкова",
+            "classroom": "ДО"
+          }
+        }
+      },
+      "3": {
+        "1": {
+          "odd": {
+            "subject": "пдис",
+            "teacher": "Куранова",
+            "classroom": "415"
+          },
+          "even": {
+            "subject": "пдис",
+            "teacher": "Куранова",
+            "classroom": "415"
+          }
+        },
+        "2": {
+          "odd": {
+            "subject": "пдис",
+            "teacher": "Куранова",
+            "classroom": "415"
+          },
+          "even": {
+            "subject": "пдис",
+            "teacher": "Куранова",
+            "classroom": "415"
+          }
+        },
+        "3": {
+          "odd": {
+            "subject": "итпс",
+            "teacher": "Горячев",
+            "classroom": "402"
+          },
+          "even": {
+            "subject": "итпс",
+            "teacher": "Горячев",
+            "classroom": "402"
+          }
+        },
+        "4": {
+          "odd": {
+            "subject": "итпс",
+            "teacher": "Горячев",
+            "classroom": "402"
+          },
+          "even": {
+            "subject": "итпс",
+            "teacher": "Горячев",
+            "classroom": "402"
+          }
+        },
+        "5": {
+          "odd": {
+            "subject": "кл.час. \"Разг. о важн\"",
+            "teacher": "Куранова",
+            "classroom": "415"
+          },
+          "even": {
+            "subject": "кл.час. \"Разг. о важн\"",
+            "teacher": "Куранова",
+            "classroom": "415"
+          }
+        },
+        "6": {
+          "odd": {
+            "subject": "",
+            "teacher": "",
+            "classroom": "402"
+          },
+          "even": {
+            "subject": "",
+            "teacher": "",
+            "classroom": "402"
+          }
+        }
+      },
+      "4": {
+        "1": {
+          "odd": {
+            "subject": "тис",
+            "teacher": "Качалкова",
+            "classroom": "ДО"
+          },
+          "even": {
+            "subject": "тис",
+            "teacher": "Качалкова",
+            "classroom": "ДО"
+          }
+        },
+        "2": {
+          "odd": {
+            "subject": "тис",
+            "teacher": "Качалкова",
+            "classroom": "ДО"
+          },
+          "even": {
+            "subject": "тис",
+            "teacher": "Качалкова",
+            "classroom": "ДО"
+          }
+        },
+        "3": {
+          "odd": {
+            "subject": "тис",
+            "teacher": "Качалкова",
+            "classroom": "ДО"
+          },
+          "even": {
+            "subject": "тис",
+            "teacher": "Качалкова",
+            "classroom": "ДО"
+          }
+        },
+        "5": {
+          "odd": {
+            "subject": "",
+            "teacher": "",
+            "classroom": "418"
+          },
+          "even": {
+            "subject": "",
+            "teacher": "",
+            "classroom": "418"
+          }
+        }
+      }
+    },
     "Д 25-3": {
       "0": {
         "4": {
@@ -14329,246 +14581,6 @@
           }
         }
       }
-    },
-    "ИС 23-1": {
-      "0": {
-        "4": {
-          "odd": {
-            "subject": "ркис",
-            "teacher": "Горячев",
-            "classroom": "402"
-          },
-          "even": {
-            "subject": "ркис",
-            "teacher": "Горячев",
-            "classroom": "402"
-          }
-        },
-        "5": {
-          "odd": {
-            "subject": "ркис",
-            "teacher": "Горячев",
-            "classroom": "402"
-          },
-          "even": {
-            "subject": "ркис",
-            "teacher": "Горячев",
-            "classroom": "402"
-          }
-        },
-        "6": {
-          "odd": {
-            "subject": "ркис",
-            "teacher": "Горячев",
-            "classroom": "402"
-          },
-          "even": {
-            "subject": "ркис",
-            "teacher": "Горячев",
-            "classroom": "402"
-          }
-        }
-      },
-      "1": {
-        "3": {
-          "odd": {
-            "subject": "ркис",
-            "teacher": "Горячев",
-            "classroom": "402"
-          },
-          "even": {
-            "subject": "ркис",
-            "teacher": "Горячев",
-            "classroom": "402"
-          }
-        },
-        "4": {
-          "odd": {
-            "subject": "уфис",
-            "teacher": "Климова",
-            "classroom": "408"
-          },
-          "even": {
-            "subject": "уфис",
-            "teacher": "Климова",
-            "classroom": "408"
-          }
-        },
-        "5": {
-          "odd": {
-            "subject": "уфис",
-            "teacher": "Климова",
-            "classroom": "408"
-          },
-          "even": {
-            "subject": "уфис",
-            "teacher": "Климова",
-            "classroom": "408"
-          }
-        },
-        "6": {
-          "odd": {
-            "subject": "уфис",
-            "teacher": "Климова",
-            "classroom": "408"
-          },
-          "even": {
-            "subject": "уфис",
-            "teacher": "Климова",
-            "classroom": "408"
-          }
-        }
-      },
-      "2": {
-        "2": {
-          "odd": {
-            "subject": "тис",
-            "teacher": "Качалкова",
-            "classroom": "ДО"
-          },
-          "even": {
-            "subject": "тис",
-            "teacher": "Качалкова",
-            "classroom": "ДО"
-          }
-        },
-        "3": {
-          "odd": {
-            "subject": "тис",
-            "teacher": "Качалкова",
-            "classroom": "ДО"
-          },
-          "even": {
-            "subject": "тис",
-            "teacher": "Качалкова",
-            "classroom": "ДО"
-          }
-        },
-        "4": {
-          "odd": {
-            "subject": "ркис",
-            "teacher": "Горячев",
-            "classroom": "402"
-          },
-          "even": {
-            "subject": "ркис",
-            "teacher": "Горячев",
-            "classroom": "402"
-          }
-        },
-        "5": {
-          "odd": {
-            "subject": "ркис",
-            "teacher": "Горячев",
-            "classroom": "402"
-          },
-          "even": {
-            "subject": "ркис",
-            "teacher": "Горячев",
-            "classroom": "402"
-          }
-        },
-        "6": {
-          "odd": {
-            "subject": "кл.час. \"Разг. о важн\"",
-            "teacher": "Титова",
-            "classroom": "214"
-          },
-          "even": {
-            "subject": "кл.час. \"Разг. о важн\"",
-            "teacher": "Титова",
-            "classroom": "214"
-          }
-        }
-      },
-      "3": {
-        "1": {
-          "odd": {
-            "subject": "тис",
-            "teacher": "Качалкова",
-            "classroom": "118"
-          },
-          "even": {
-            "subject": "тис",
-            "teacher": "Качалкова",
-            "classroom": "118"
-          }
-        },
-        "2": {
-          "odd": {
-            "subject": "тис",
-            "teacher": "Качалкова",
-            "classroom": "118"
-          },
-          "even": {
-            "subject": "тис",
-            "teacher": "Качалкова",
-            "classroom": "118"
-          }
-        },
-        "3": {
-          "odd": {
-            "subject": "пдис",
-            "teacher": "Куранова",
-            "classroom": "415"
-          },
-          "even": {
-            "subject": "пдис",
-            "teacher": "Куранова",
-            "classroom": "415"
-          }
-        },
-        "4": {
-          "odd": {
-            "subject": "пдис",
-            "teacher": "Куранова",
-            "classroom": "415"
-          },
-          "even": {
-            "subject": "пдис",
-            "teacher": "Куранова",
-            "classroom": "415"
-          }
-        }
-      },
-      "4": {
-        "1": {
-          "odd": {
-            "subject": "тис",
-            "teacher": "Качалкова",
-            "classroom": "118"
-          },
-          "even": {
-            "subject": "тис",
-            "teacher": "Качалкова",
-            "classroom": "118"
-          }
-        },
-        "2": {
-          "odd": {
-            "subject": "тис",
-            "teacher": "Качалкова",
-            "classroom": "118"
-          },
-          "even": {
-            "subject": "тис",
-            "teacher": "Качалкова",
-            "classroom": "118"
-          }
-        },
-        "3": {
-          "odd": {
-            "subject": "тис",
-            "teacher": "Качалкова",
-            "classroom": "118"
-          },
-          "even": {
-            "subject": "тис",
-            "teacher": "Качалкова",
-            "classroom": "118"
-          }
-        }
-      }
     }
   },
   "teachers": {
@@ -14786,38 +14798,54 @@
       {
         "group": "ТЭСМО 24-1П",
         "weekday": 0,
-        "pair": 5,
-        "subject": "уат",
+        "pair": 3,
+        "subject": "ото",
         "classroom": "маст.",
         "parity": "odd"
       },
       {
         "group": "ТЭСМО 24-1П",
         "weekday": 0,
-        "pair": 5,
-        "subject": "уат",
+        "pair": 3,
+        "subject": "ото",
         "classroom": "маст.",
         "parity": "even"
       },
       {
         "group": "ТЭСМО 24-1П",
-        "weekday": 0,
-        "pair": 6,
+        "weekday": 1,
+        "pair": 1,
+        "subject": "уат",
+        "classroom": "ДО",
+        "parity": "odd"
+      },
+      {
+        "group": "ТЭСМО 24-1П",
+        "weekday": 1,
+        "pair": 1,
+        "subject": "уат",
+        "classroom": "ДО",
+        "parity": "even"
+      },
+      {
+        "group": "ТЭСМО 24-1П",
+        "weekday": 1,
+        "pair": 2,
         "subject": "уат",
         "classroom": "маст.",
         "parity": "odd"
       },
       {
         "group": "ТЭСМО 24-1П",
-        "weekday": 0,
-        "pair": 6,
+        "weekday": 1,
+        "pair": 2,
         "subject": "уат",
         "classroom": "маст.",
         "parity": "even"
       },
       {
         "group": "ТЭСМО 24-1П",
-        "weekday": 2,
+        "weekday": 1,
         "pair": 3,
         "subject": "уат",
         "classroom": "маст.",
@@ -14825,9 +14853,41 @@
       },
       {
         "group": "ТЭСМО 24-1П",
-        "weekday": 2,
+        "weekday": 1,
         "pair": 3,
         "subject": "уат",
+        "classroom": "маст.",
+        "parity": "even"
+      },
+      {
+        "group": "ТЭСМО 24-1П",
+        "weekday": 2,
+        "pair": 2,
+        "subject": "ото",
+        "classroom": "маст.",
+        "parity": "odd"
+      },
+      {
+        "group": "ТЭСМО 24-1П",
+        "weekday": 2,
+        "pair": 2,
+        "subject": "ото",
+        "classroom": "маст.",
+        "parity": "even"
+      },
+      {
+        "group": "ТЭСМО 24-1П",
+        "weekday": 2,
+        "pair": 3,
+        "subject": "ото",
+        "classroom": "маст.",
+        "parity": "odd"
+      },
+      {
+        "group": "ТЭСМО 24-1П",
+        "weekday": 2,
+        "pair": 3,
+        "subject": "ото",
         "classroom": "маст.",
         "parity": "even"
       },
@@ -14845,6 +14905,38 @@
         "pair": 4,
         "subject": "уат",
         "classroom": "маст.",
+        "parity": "even"
+      },
+      {
+        "group": "ТЭСМО 24-1П",
+        "weekday": 2,
+        "pair": 5,
+        "subject": "уат",
+        "classroom": "маст.",
+        "parity": "odd"
+      },
+      {
+        "group": "ТЭСМО 24-1П",
+        "weekday": 2,
+        "pair": 5,
+        "subject": "уат",
+        "classroom": "маст.",
+        "parity": "even"
+      },
+      {
+        "group": "ТЭСМО 24-1П",
+        "weekday": 3,
+        "pair": 1,
+        "subject": "уат",
+        "classroom": "ДО",
+        "parity": "odd"
+      },
+      {
+        "group": "ТЭСМО 24-1П",
+        "weekday": 3,
+        "pair": 1,
+        "subject": "уат",
+        "classroom": "ДО",
         "parity": "even"
       }
     ],
@@ -16013,39 +16105,7 @@
       },
       {
         "group": "ТЭСМО 24-1П",
-        "weekday": 3,
-        "pair": 5,
-        "subject": "тэд",
-        "classroom": "114",
-        "parity": "odd"
-      },
-      {
-        "group": "ТЭСМО 24-1П",
-        "weekday": 3,
-        "pair": 5,
-        "subject": "тэд",
-        "classroom": "114",
-        "parity": "even"
-      },
-      {
-        "group": "ТЭСМО 24-1П",
-        "weekday": 3,
-        "pair": 6,
-        "subject": "тэд",
-        "classroom": "114",
-        "parity": "odd"
-      },
-      {
-        "group": "ТЭСМО 24-1П",
-        "weekday": 3,
-        "pair": 6,
-        "subject": "тэд",
-        "classroom": "114",
-        "parity": "even"
-      },
-      {
-        "group": "ТЭСМО 24-1П",
-        "weekday": 4,
+        "weekday": 0,
         "pair": 4,
         "subject": "оппр",
         "classroom": "114",
@@ -16053,7 +16113,7 @@
       },
       {
         "group": "ТЭСМО 24-1П",
-        "weekday": 4,
+        "weekday": 0,
         "pair": 4,
         "subject": "оппр",
         "classroom": "114",
@@ -16061,7 +16121,7 @@
       },
       {
         "group": "ТЭСМО 24-1П",
-        "weekday": 4,
+        "weekday": 0,
         "pair": 5,
         "subject": "оппр",
         "classroom": "114",
@@ -16069,7 +16129,7 @@
       },
       {
         "group": "ТЭСМО 24-1П",
-        "weekday": 4,
+        "weekday": 0,
         "pair": 5,
         "subject": "оппр",
         "classroom": "114",
@@ -16077,7 +16137,7 @@
       },
       {
         "group": "ТЭСМО 24-1П",
-        "weekday": 4,
+        "weekday": 0,
         "pair": 6,
         "subject": "оппр",
         "classroom": "114",
@@ -16085,7 +16145,7 @@
       },
       {
         "group": "ТЭСМО 24-1П",
-        "weekday": 4,
+        "weekday": 0,
         "pair": 6,
         "subject": "оппр",
         "classroom": "114",
@@ -16203,104 +16263,6 @@
         "pair": 4,
         "subject": "инф.",
         "classroom": "218",
-        "parity": "even"
-      }
-    ],
-    "Волостныз": [
-      {
-        "group": "ТЭСМО 24-1П",
-        "weekday": 0,
-        "pair": 3,
-        "subject": "тдо",
-        "classroom": "113",
-        "parity": "odd"
-      },
-      {
-        "group": "ТЭСМО 24-1П",
-        "weekday": 0,
-        "pair": 3,
-        "subject": "тдо",
-        "classroom": "113",
-        "parity": "even"
-      },
-      {
-        "group": "ТЭСМО 24-1П",
-        "weekday": 1,
-        "pair": 1,
-        "subject": "тдо",
-        "classroom": "113",
-        "parity": "odd"
-      },
-      {
-        "group": "ТЭСМО 24-1П",
-        "weekday": 1,
-        "pair": 1,
-        "subject": "тдо",
-        "classroom": "113",
-        "parity": "even"
-      },
-      {
-        "group": "ТЭСМО 24-1П",
-        "weekday": 1,
-        "pair": 2,
-        "subject": "тдо",
-        "classroom": "113",
-        "parity": "odd"
-      },
-      {
-        "group": "ТЭСМО 24-1П",
-        "weekday": 1,
-        "pair": 2,
-        "subject": "тдо",
-        "classroom": "113",
-        "parity": "even"
-      },
-      {
-        "group": "ТЭСМО 24-1П",
-        "weekday": 1,
-        "pair": 3,
-        "subject": "тдо",
-        "classroom": "113",
-        "parity": "odd"
-      },
-      {
-        "group": "ТЭСМО 24-1П",
-        "weekday": 1,
-        "pair": 3,
-        "subject": "тдо",
-        "classroom": "113",
-        "parity": "even"
-      },
-      {
-        "group": "ТЭСМО 24-1П",
-        "weekday": 1,
-        "pair": 4,
-        "subject": "тдо",
-        "classroom": "113",
-        "parity": "odd"
-      },
-      {
-        "group": "ТЭСМО 24-1П",
-        "weekday": 1,
-        "pair": 4,
-        "subject": "тдо",
-        "classroom": "113",
-        "parity": "even"
-      },
-      {
-        "group": "ТЭСМО 24-1П",
-        "weekday": 1,
-        "pair": 5,
-        "subject": "кл.час \"Разг. о важн.\"",
-        "classroom": "113",
-        "parity": "odd"
-      },
-      {
-        "group": "ТЭСМО 24-1П",
-        "weekday": 1,
-        "pair": 5,
-        "subject": "кл.час \"Разг. о важн.\"",
-        "classroom": "113",
         "parity": "even"
       }
     ],
@@ -16502,6 +16464,22 @@
         "weekday": 4,
         "pair": 4,
         "subject": "снабж.",
+        "classroom": "113",
+        "parity": "even"
+      },
+      {
+        "group": "ТЭСМО 24-1П",
+        "weekday": 2,
+        "pair": 1,
+        "subject": "кл.час \"Разг. о важн.\"",
+        "classroom": "113",
+        "parity": "odd"
+      },
+      {
+        "group": "ТЭСМО 24-1П",
+        "weekday": 2,
+        "pair": 1,
+        "subject": "кл.час \"Разг. о важн.\"",
         "classroom": "113",
         "parity": "even"
       }
@@ -17002,194 +16980,178 @@
         "parity": "even"
       },
       {
-        "group": "ИС 23-2",
+        "group": "ИС 23-1",
         "weekday": 0,
-        "pair": 1,
-        "subject": "итпс",
-        "classroom": "402",
-        "parity": "odd"
-      },
-      {
-        "group": "ИС 23-2",
-        "weekday": 0,
-        "pair": 1,
-        "subject": "итпс",
-        "classroom": "402",
-        "parity": "even"
-      },
-      {
-        "group": "ИС 23-2",
-        "weekday": 0,
-        "pair": 2,
-        "subject": "итпс",
-        "classroom": "402",
-        "parity": "odd"
-      },
-      {
-        "group": "ИС 23-2",
-        "weekday": 0,
-        "pair": 2,
-        "subject": "итпс",
-        "classroom": "402",
-        "parity": "even"
-      },
-      {
-        "group": "ИС 23-2",
-        "weekday": 0,
-        "pair": 3,
-        "subject": "итпс",
-        "classroom": "402",
-        "parity": "odd"
-      },
-      {
-        "group": "ИС 23-2",
-        "weekday": 0,
-        "pair": 3,
-        "subject": "итпс",
-        "classroom": "402",
-        "parity": "even"
-      },
-      {
-        "group": "ИС 23-2",
-        "weekday": 1,
         "pair": 1,
         "subject": "ркис",
         "classroom": "402",
         "parity": "odd"
       },
       {
-        "group": "ИС 23-2",
-        "weekday": 1,
+        "group": "ИС 23-1",
+        "weekday": 0,
         "pair": 1,
         "subject": "ркис",
         "classroom": "402",
         "parity": "even"
       },
       {
-        "group": "ИС 23-2",
-        "weekday": 1,
+        "group": "ИС 23-1",
+        "weekday": 0,
         "pair": 2,
         "subject": "ркис",
         "classroom": "402",
         "parity": "odd"
       },
       {
-        "group": "ИС 23-2",
-        "weekday": 1,
+        "group": "ИС 23-1",
+        "weekday": 0,
         "pair": 2,
         "subject": "ркис",
         "classroom": "402",
         "parity": "even"
       },
       {
-        "group": "ИС 23-2",
-        "weekday": 2,
-        "pair": 2,
-        "subject": "ркис",
+        "group": "ИС 23-1",
+        "weekday": 0,
+        "pair": 3,
+        "subject": "итпс",
         "classroom": "402",
         "parity": "odd"
       },
       {
-        "group": "ИС 23-2",
-        "weekday": 2,
-        "pair": 2,
-        "subject": "ркис",
+        "group": "ИС 23-1",
+        "weekday": 0,
+        "pair": 3,
+        "subject": "итпс",
         "classroom": "402",
         "parity": "even"
       },
       {
-        "group": "ИС 23-2",
+        "group": "ИС 23-1",
         "weekday": 2,
-        "pair": 3,
-        "subject": "ркис",
-        "classroom": "402",
-        "parity": "odd"
-      },
-      {
-        "group": "ИС 23-2",
-        "weekday": 2,
-        "pair": 3,
-        "subject": "ркис",
-        "classroom": "402",
-        "parity": "even"
-      },
-      {
-        "group": "ИС 23-2",
-        "weekday": 3,
-        "pair": 3,
-        "subject": "ркис",
-        "classroom": "402",
-        "parity": "odd"
-      },
-      {
-        "group": "ИС 23-2",
-        "weekday": 3,
-        "pair": 3,
-        "subject": "ркис",
-        "classroom": "402",
-        "parity": "even"
-      },
-      {
-        "group": "ИС 23-2",
-        "weekday": 3,
         "pair": 4,
-        "subject": "ркис",
+        "subject": "итпс",
         "classroom": "402",
         "parity": "odd"
       },
       {
-        "group": "ИС 23-2",
-        "weekday": 3,
+        "group": "ИС 23-1",
+        "weekday": 2,
         "pair": 4,
-        "subject": "ркис",
+        "subject": "итпс",
         "classroom": "402",
         "parity": "even"
       },
       {
-        "group": "ИС 23-2",
+        "group": "ИС 23-1",
+        "weekday": 2,
+        "pair": 5,
+        "subject": "итпс",
+        "classroom": "402",
+        "parity": "odd"
+      },
+      {
+        "group": "ИС 23-1",
+        "weekday": 2,
+        "pair": 5,
+        "subject": "итпс",
+        "classroom": "402",
+        "parity": "even"
+      },
+      {
+        "group": "ИС 23-1",
+        "weekday": 3,
+        "pair": 1,
+        "subject": "итпс",
+        "classroom": "402",
+        "parity": "odd"
+      },
+      {
+        "group": "ИС 23-1",
+        "weekday": 3,
+        "pair": 1,
+        "subject": "итпс",
+        "classroom": "402",
+        "parity": "even"
+      },
+      {
+        "group": "ИС 23-1",
+        "weekday": 3,
+        "pair": 2,
+        "subject": "итпс",
+        "classroom": "402",
+        "parity": "odd"
+      },
+      {
+        "group": "ИС 23-1",
+        "weekday": 3,
+        "pair": 2,
+        "subject": "итпс",
+        "classroom": "402",
+        "parity": "even"
+      },
+      {
+        "group": "ИС 23-1",
+        "weekday": 4,
+        "pair": 3,
+        "subject": "итпс",
+        "classroom": "402",
+        "parity": "odd"
+      },
+      {
+        "group": "ИС 23-1",
+        "weekday": 4,
+        "pair": 3,
+        "subject": "итпс",
+        "classroom": "402",
+        "parity": "even"
+      },
+      {
+        "group": "ИС 23-1",
         "weekday": 4,
         "pair": 4,
-        "subject": "ркис",
+        "subject": "итпс",
         "classroom": "402",
         "parity": "odd"
       },
       {
-        "group": "ИС 23-2",
+        "group": "ИС 23-1",
         "weekday": 4,
         "pair": 4,
-        "subject": "ркис",
+        "subject": "итпс",
         "classroom": "402",
         "parity": "even"
       },
       {
-        "group": "ИС 23-2",
+        "group": "ИС 23-1",
         "weekday": 4,
         "pair": 5,
-        "subject": "ркис",
+        "subject": "итпс",
         "classroom": "402",
         "parity": "odd"
       },
       {
-        "group": "ИС 23-2",
+        "group": "ИС 23-1",
         "weekday": 4,
         "pair": 5,
-        "subject": "ркис",
+        "subject": "итпс",
         "classroom": "402",
         "parity": "even"
       },
       {
-        "group": "ИС 23-2",
+        "group": "ИС 23-1",
         "weekday": 4,
         "pair": 6,
-        "subject": "ркис",
+        "subject": "итпс",
         "classroom": "402",
         "parity": "odd"
       },
       {
-        "group": "ИС 23-2",
+        "group": "ИС 23-1",
         "weekday": 4,
         "pair": 6,
-        "subject": "ркис",
+        "subject": "итпс",
         "classroom": "402",
         "parity": "even"
       },
@@ -17338,98 +17300,162 @@
         "parity": "even"
       },
       {
-        "group": "ИС 23-1",
+        "group": "ИС 23-2",
         "weekday": 0,
         "pair": 4,
-        "subject": "ркис",
+        "subject": "итпс",
         "classroom": "402",
         "parity": "odd"
       },
       {
-        "group": "ИС 23-1",
+        "group": "ИС 23-2",
         "weekday": 0,
         "pair": 4,
-        "subject": "ркис",
+        "subject": "итпс",
         "classroom": "402",
         "parity": "even"
       },
       {
-        "group": "ИС 23-1",
+        "group": "ИС 23-2",
         "weekday": 0,
         "pair": 5,
-        "subject": "ркис",
+        "subject": "итпс",
         "classroom": "402",
         "parity": "odd"
       },
       {
-        "group": "ИС 23-1",
+        "group": "ИС 23-2",
         "weekday": 0,
         "pair": 5,
-        "subject": "ркис",
+        "subject": "итпс",
         "classroom": "402",
         "parity": "even"
       },
       {
-        "group": "ИС 23-1",
+        "group": "ИС 23-2",
         "weekday": 0,
         "pair": 6,
-        "subject": "ркис",
+        "subject": "итпс",
         "classroom": "402",
         "parity": "odd"
       },
       {
-        "group": "ИС 23-1",
+        "group": "ИС 23-2",
         "weekday": 0,
         "pair": 6,
-        "subject": "ркис",
+        "subject": "итпс",
         "classroom": "402",
         "parity": "even"
       },
       {
-        "group": "ИС 23-1",
+        "group": "ИС 23-2",
         "weekday": 1,
-        "pair": 3,
-        "subject": "ркис",
+        "pair": 4,
+        "subject": "итпс",
         "classroom": "402",
         "parity": "odd"
       },
       {
-        "group": "ИС 23-1",
+        "group": "ИС 23-2",
         "weekday": 1,
+        "pair": 4,
+        "subject": "итпс",
+        "classroom": "402",
+        "parity": "even"
+      },
+      {
+        "group": "ИС 23-2",
+        "weekday": 1,
+        "pair": 5,
+        "subject": "иптс",
+        "classroom": "402",
+        "parity": "odd"
+      },
+      {
+        "group": "ИС 23-2",
+        "weekday": 1,
+        "pair": 5,
+        "subject": "иптс",
+        "classroom": "402",
+        "parity": "even"
+      },
+      {
+        "group": "ИС 23-2",
+        "weekday": 1,
+        "pair": 6,
+        "subject": "иптс",
+        "classroom": "402",
+        "parity": "odd"
+      },
+      {
+        "group": "ИС 23-2",
+        "weekday": 1,
+        "pair": 6,
+        "subject": "иптс",
+        "classroom": "402",
+        "parity": "even"
+      },
+      {
+        "group": "ИС 23-2",
+        "weekday": 2,
+        "pair": 2,
+        "subject": "итпс",
+        "classroom": "402",
+        "parity": "odd"
+      },
+      {
+        "group": "ИС 23-2",
+        "weekday": 2,
+        "pair": 2,
+        "subject": "итпс",
+        "classroom": "402",
+        "parity": "even"
+      },
+      {
+        "group": "ИС 23-2",
+        "weekday": 2,
         "pair": 3,
-        "subject": "ркис",
-        "classroom": "402",
-        "parity": "even"
-      },
-      {
-        "group": "ИС 23-1",
-        "weekday": 2,
-        "pair": 4,
-        "subject": "ркис",
+        "subject": "итпс",
         "classroom": "402",
         "parity": "odd"
       },
       {
-        "group": "ИС 23-1",
+        "group": "ИС 23-2",
         "weekday": 2,
-        "pair": 4,
-        "subject": "ркис",
+        "pair": 3,
+        "subject": "итпс",
         "classroom": "402",
         "parity": "even"
       },
       {
-        "group": "ИС 23-1",
-        "weekday": 2,
-        "pair": 5,
-        "subject": "ркис",
+        "group": "ИС 23-2",
+        "weekday": 3,
+        "pair": 3,
+        "subject": "итпс",
         "classroom": "402",
         "parity": "odd"
       },
       {
-        "group": "ИС 23-1",
-        "weekday": 2,
-        "pair": 5,
-        "subject": "ркис",
+        "group": "ИС 23-2",
+        "weekday": 3,
+        "pair": 3,
+        "subject": "итпс",
+        "classroom": "402",
+        "parity": "even"
+      },
+      {
+        "group": "ИС 23-2",
+        "weekday": 3,
+        "pair": 4,
+        "subject": "итпс",
+        "classroom": "402",
+        "parity": "odd"
+      },
+      {
+        "group": "ИС 23-2",
+        "weekday": 3,
+        "pair": 4,
+        "subject": "итпс",
         "classroom": "402",
         "parity": "even"
       }
@@ -19274,7 +19300,7 @@
       {
         "group": "ТЭСМО 24-1П",
         "weekday": 3,
-        "pair": 4,
+        "pair": 2,
         "subject": "ин.яз.",
         "classroom": "407",
         "parity": "odd"
@@ -19282,7 +19308,7 @@
       {
         "group": "ТЭСМО 24-1П",
         "weekday": 3,
-        "pair": 4,
+        "pair": 2,
         "subject": "ин.яз.",
         "classroom": "407",
         "parity": "even"
@@ -19444,35 +19470,83 @@
         "parity": "even"
       },
       {
-        "group": "ИС 23-2",
+        "group": "ИС 23-1",
         "weekday": 1,
-        "pair": 3,
+        "pair": 2,
         "subject": "тис",
-        "classroom": "301",
+        "classroom": "ДО",
         "parity": "odd"
       },
       {
-        "group": "ИС 23-2",
+        "group": "ИС 23-1",
         "weekday": 1,
-        "pair": 3,
+        "pair": 2,
         "subject": "тис",
-        "classroom": "301",
+        "classroom": "ДО",
         "parity": "even"
       },
       {
-        "group": "ИС 23-2",
+        "group": "ИС 23-1",
         "weekday": 1,
-        "pair": 4,
+        "pair": 3,
         "subject": "тис",
-        "classroom": "301",
+        "classroom": "ДО",
         "parity": "odd"
       },
       {
-        "group": "ИС 23-2",
+        "group": "ИС 23-1",
+        "weekday": 1,
+        "pair": 3,
+        "subject": "тис",
+        "classroom": "ДО",
+        "parity": "even"
+      },
+      {
+        "group": "ИС 23-1",
         "weekday": 1,
         "pair": 4,
         "subject": "тис",
-        "classroom": "301",
+        "classroom": "ДО",
+        "parity": "odd"
+      },
+      {
+        "group": "ИС 23-1",
+        "weekday": 1,
+        "pair": 4,
+        "subject": "тис",
+        "classroom": "ДО",
+        "parity": "even"
+      },
+      {
+        "group": "ИС 23-1",
+        "weekday": 2,
+        "pair": 2,
+        "subject": "тис",
+        "classroom": "ДО",
+        "parity": "odd"
+      },
+      {
+        "group": "ИС 23-1",
+        "weekday": 2,
+        "pair": 2,
+        "subject": "тис",
+        "classroom": "ДО",
+        "parity": "even"
+      },
+      {
+        "group": "ИС 23-1",
+        "weekday": 2,
+        "pair": 3,
+        "subject": "тис",
+        "classroom": "ДО",
+        "parity": "odd"
+      },
+      {
+        "group": "ИС 23-1",
+        "weekday": 2,
+        "pair": 3,
+        "subject": "тис",
+        "classroom": "ДО",
         "parity": "even"
       },
       {
@@ -19492,115 +19566,83 @@
         "parity": "even"
       },
       {
-        "group": "ИС 23-1",
+        "group": "ИС 23-2",
         "weekday": 2,
+        "pair": 4,
+        "subject": "тис",
+        "classroom": "ДО",
+        "parity": "odd"
+      },
+      {
+        "group": "ИС 23-2",
+        "weekday": 2,
+        "pair": 4,
+        "subject": "тис",
+        "classroom": "ДО",
+        "parity": "even"
+      },
+      {
+        "group": "ИС 23-2",
+        "weekday": 2,
+        "pair": 5,
+        "subject": "тис",
+        "classroom": "ДО",
+        "parity": "odd"
+      },
+      {
+        "group": "ИС 23-2",
+        "weekday": 2,
+        "pair": 5,
+        "subject": "тис",
+        "classroom": "ДО",
+        "parity": "even"
+      },
+      {
+        "group": "ИС 23-2",
+        "weekday": 4,
+        "pair": 1,
+        "subject": "тис",
+        "classroom": "ДО",
+        "parity": "odd"
+      },
+      {
+        "group": "ИС 23-2",
+        "weekday": 4,
+        "pair": 1,
+        "subject": "тис",
+        "classroom": "ДО",
+        "parity": "even"
+      },
+      {
+        "group": "ИС 23-2",
+        "weekday": 4,
         "pair": 2,
         "subject": "тис",
         "classroom": "ДО",
         "parity": "odd"
       },
       {
-        "group": "ИС 23-1",
-        "weekday": 2,
+        "group": "ИС 23-2",
+        "weekday": 4,
         "pair": 2,
         "subject": "тис",
         "classroom": "ДО",
         "parity": "even"
       },
       {
-        "group": "ИС 23-1",
-        "weekday": 2,
+        "group": "ИС 23-2",
+        "weekday": 4,
         "pair": 3,
         "subject": "тис",
         "classroom": "ДО",
         "parity": "odd"
       },
       {
-        "group": "ИС 23-1",
-        "weekday": 2,
+        "group": "ИС 23-2",
+        "weekday": 4,
         "pair": 3,
         "subject": "тис",
         "classroom": "ДО",
-        "parity": "even"
-      },
-      {
-        "group": "ИС 23-1",
-        "weekday": 3,
-        "pair": 1,
-        "subject": "тис",
-        "classroom": "118",
-        "parity": "odd"
-      },
-      {
-        "group": "ИС 23-1",
-        "weekday": 3,
-        "pair": 1,
-        "subject": "тис",
-        "classroom": "118",
-        "parity": "even"
-      },
-      {
-        "group": "ИС 23-1",
-        "weekday": 3,
-        "pair": 2,
-        "subject": "тис",
-        "classroom": "118",
-        "parity": "odd"
-      },
-      {
-        "group": "ИС 23-1",
-        "weekday": 3,
-        "pair": 2,
-        "subject": "тис",
-        "classroom": "118",
-        "parity": "even"
-      },
-      {
-        "group": "ИС 23-1",
-        "weekday": 4,
-        "pair": 1,
-        "subject": "тис",
-        "classroom": "118",
-        "parity": "odd"
-      },
-      {
-        "group": "ИС 23-1",
-        "weekday": 4,
-        "pair": 1,
-        "subject": "тис",
-        "classroom": "118",
-        "parity": "even"
-      },
-      {
-        "group": "ИС 23-1",
-        "weekday": 4,
-        "pair": 2,
-        "subject": "тис",
-        "classroom": "118",
-        "parity": "odd"
-      },
-      {
-        "group": "ИС 23-1",
-        "weekday": 4,
-        "pair": 2,
-        "subject": "тис",
-        "classroom": "118",
-        "parity": "even"
-      },
-      {
-        "group": "ИС 23-1",
-        "weekday": 4,
-        "pair": 3,
-        "subject": "тис",
-        "classroom": "118",
-        "parity": "odd"
-      },
-      {
-        "group": "ИС 23-1",
-        "weekday": 4,
-        "pair": 3,
-        "subject": "тис",
-        "classroom": "118",
         "parity": "even"
       }
     ],
@@ -20470,38 +20512,6 @@
         "parity": "even"
       },
       {
-        "group": "ИС 23-2",
-        "weekday": 2,
-        "pair": 4,
-        "subject": "уфис",
-        "classroom": "415",
-        "parity": "odd"
-      },
-      {
-        "group": "ИС 23-2",
-        "weekday": 2,
-        "pair": 4,
-        "subject": "уфис",
-        "classroom": "415",
-        "parity": "even"
-      },
-      {
-        "group": "ИС 23-2",
-        "weekday": 2,
-        "pair": 5,
-        "subject": "уфис",
-        "classroom": "415",
-        "parity": "odd"
-      },
-      {
-        "group": "ИС 23-2",
-        "weekday": 2,
-        "pair": 5,
-        "subject": "уфис",
-        "classroom": "415",
-        "parity": "even"
-      },
-      {
         "group": "ИБ 23-1",
         "weekday": 2,
         "pair": 1,
@@ -20630,6 +20640,22 @@
         "parity": "even"
       },
       {
+        "group": "ИС 23-2",
+        "weekday": 0,
+        "pair": 3,
+        "subject": "уфис",
+        "classroom": "214",
+        "parity": "odd"
+      },
+      {
+        "group": "ИС 23-2",
+        "weekday": 0,
+        "pair": 3,
+        "subject": "уфис",
+        "classroom": "214",
+        "parity": "even"
+      },
+      {
         "group": "Д 25-3",
         "weekday": 2,
         "pair": 2,
@@ -20643,54 +20669,6 @@
         "pair": 2,
         "subject": "мат.",
         "classroom": "213",
-        "parity": "even"
-      },
-      {
-        "group": "ИС 23-1",
-        "weekday": 1,
-        "pair": 4,
-        "subject": "уфис",
-        "classroom": "408",
-        "parity": "odd"
-      },
-      {
-        "group": "ИС 23-1",
-        "weekday": 1,
-        "pair": 4,
-        "subject": "уфис",
-        "classroom": "408",
-        "parity": "even"
-      },
-      {
-        "group": "ИС 23-1",
-        "weekday": 1,
-        "pair": 5,
-        "subject": "уфис",
-        "classroom": "408",
-        "parity": "odd"
-      },
-      {
-        "group": "ИС 23-1",
-        "weekday": 1,
-        "pair": 5,
-        "subject": "уфис",
-        "classroom": "408",
-        "parity": "even"
-      },
-      {
-        "group": "ИС 23-1",
-        "weekday": 1,
-        "pair": 6,
-        "subject": "уфис",
-        "classroom": "408",
-        "parity": "odd"
-      },
-      {
-        "group": "ИС 23-1",
-        "weekday": 1,
-        "pair": 6,
-        "subject": "уфис",
-        "classroom": "408",
         "parity": "even"
       }
     ],
@@ -21502,50 +21480,34 @@
     ],
     "Куранова": [
       {
-        "group": "ИС 23-2",
+        "group": "ИС 23-1",
         "weekday": 3,
-        "pair": 1,
+        "pair": 3,
         "subject": "пдис",
         "classroom": "415",
         "parity": "odd"
       },
       {
-        "group": "ИС 23-2",
+        "group": "ИС 23-1",
         "weekday": 3,
-        "pair": 1,
+        "pair": 3,
         "subject": "пдис",
         "classroom": "415",
         "parity": "even"
       },
       {
-        "group": "ИС 23-2",
+        "group": "ИС 23-1",
         "weekday": 3,
-        "pair": 2,
+        "pair": 4,
         "subject": "пдис",
         "classroom": "415",
         "parity": "odd"
       },
       {
-        "group": "ИС 23-2",
+        "group": "ИС 23-1",
         "weekday": 3,
-        "pair": 2,
+        "pair": 4,
         "subject": "пдис",
-        "classroom": "415",
-        "parity": "even"
-      },
-      {
-        "group": "ИС 23-2",
-        "weekday": 3,
-        "pair": 5,
-        "subject": "кл.час. \"Разг. о важн\"",
-        "classroom": "415",
-        "parity": "odd"
-      },
-      {
-        "group": "ИС 23-2",
-        "weekday": 3,
-        "pair": 5,
-        "subject": "кл.час. \"Разг. о важн\"",
         "classroom": "415",
         "parity": "even"
       },
@@ -21806,34 +21768,50 @@
         "parity": "even"
       },
       {
-        "group": "ИС 23-1",
+        "group": "ИС 23-2",
         "weekday": 3,
-        "pair": 3,
+        "pair": 1,
         "subject": "пдис",
         "classroom": "415",
         "parity": "odd"
       },
       {
-        "group": "ИС 23-1",
+        "group": "ИС 23-2",
         "weekday": 3,
-        "pair": 3,
+        "pair": 1,
         "subject": "пдис",
         "classroom": "415",
         "parity": "even"
       },
       {
-        "group": "ИС 23-1",
+        "group": "ИС 23-2",
         "weekday": 3,
-        "pair": 4,
+        "pair": 2,
         "subject": "пдис",
         "classroom": "415",
         "parity": "odd"
       },
       {
-        "group": "ИС 23-1",
+        "group": "ИС 23-2",
         "weekday": 3,
-        "pair": 4,
+        "pair": 2,
         "subject": "пдис",
+        "classroom": "415",
+        "parity": "even"
+      },
+      {
+        "group": "ИС 23-2",
+        "weekday": 3,
+        "pair": 5,
+        "subject": "кл.час. \"Разг. о важн\"",
+        "classroom": "415",
+        "parity": "odd"
+      },
+      {
+        "group": "ИС 23-2",
+        "weekday": 3,
+        "pair": 5,
+        "subject": "кл.час. \"Разг. о важн\"",
         "classroom": "415",
         "parity": "even"
       }
@@ -25890,7 +25868,7 @@
         "weekday": 1,
         "pair": 1,
         "subject": "хим.",
-        "classroom": "",
+        "classroom": "118",
         "parity": "odd"
       },
       {
@@ -25898,7 +25876,7 @@
         "weekday": 1,
         "pair": 1,
         "subject": "хим.",
-        "classroom": "",
+        "classroom": "118",
         "parity": "even"
       },
       {
@@ -30422,6 +30400,22 @@
         "parity": "even"
       },
       {
+        "group": "ИС 23-1",
+        "weekday": 2,
+        "pair": 6,
+        "subject": "кл.час. \"Разг. о важн\"",
+        "classroom": "214",
+        "parity": "odd"
+      },
+      {
+        "group": "ИС 23-1",
+        "weekday": 2,
+        "pair": 6,
+        "subject": "кл.час. \"Разг. о важн\"",
+        "classroom": "214",
+        "parity": "even"
+      },
+      {
         "group": "А 26-2",
         "weekday": 1,
         "pair": 2,
@@ -30522,22 +30516,6 @@
         "weekday": 4,
         "pair": 4,
         "subject": "инф.",
-        "classroom": "214",
-        "parity": "even"
-      },
-      {
-        "group": "ИС 23-1",
-        "weekday": 2,
-        "pair": 6,
-        "subject": "кл.час. \"Разг. о важн\"",
-        "classroom": "214",
-        "parity": "odd"
-      },
-      {
-        "group": "ИС 23-1",
-        "weekday": 2,
-        "pair": 6,
-        "subject": "кл.час. \"Разг. о важн\"",
         "classroom": "214",
         "parity": "even"
       }
@@ -31348,22 +31326,6 @@
         "parity": "even"
       },
       {
-        "group": "ТЭСМО 24-1П",
-        "weekday": 0,
-        "pair": 4,
-        "subject": "физ-ра",
-        "classroom": "004",
-        "parity": "odd"
-      },
-      {
-        "group": "ТЭСМО 24-1П",
-        "weekday": 0,
-        "pair": 4,
-        "subject": "физ-ра",
-        "classroom": "004",
-        "parity": "even"
-      },
-      {
         "group": "ПСК 23-1",
         "weekday": 3,
         "pair": 2,
@@ -31655,32 +31617,80 @@
       },
       {
         "group": "ТЭСМО 24-1П",
-        "weekday": 2,
-        "pair": 1,
+        "weekday": 3,
+        "pair": 3,
         "subject": "пип",
         "classroom": "420",
         "parity": "odd"
       },
       {
         "group": "ТЭСМО 24-1П",
-        "weekday": 2,
-        "pair": 1,
+        "weekday": 3,
+        "pair": 3,
         "subject": "пип",
         "classroom": "420",
         "parity": "even"
       },
       {
         "group": "ТЭСМО 24-1П",
-        "weekday": 2,
-        "pair": 2,
+        "weekday": 3,
+        "pair": 4,
         "subject": "пип",
         "classroom": "420",
         "parity": "odd"
       },
       {
         "group": "ТЭСМО 24-1П",
-        "weekday": 2,
-        "pair": 2,
+        "weekday": 3,
+        "pair": 4,
+        "subject": "пип",
+        "classroom": "420",
+        "parity": "even"
+      },
+      {
+        "group": "ТЭСМО 24-1П",
+        "weekday": 4,
+        "pair": 4,
+        "subject": "пип",
+        "classroom": "420",
+        "parity": "odd"
+      },
+      {
+        "group": "ТЭСМО 24-1П",
+        "weekday": 4,
+        "pair": 4,
+        "subject": "пип",
+        "classroom": "420",
+        "parity": "even"
+      },
+      {
+        "group": "ТЭСМО 24-1П",
+        "weekday": 4,
+        "pair": 5,
+        "subject": "пип",
+        "classroom": "420",
+        "parity": "odd"
+      },
+      {
+        "group": "ТЭСМО 24-1П",
+        "weekday": 4,
+        "pair": 5,
+        "subject": "пип",
+        "classroom": "420",
+        "parity": "even"
+      },
+      {
+        "group": "ТЭСМО 24-1П",
+        "weekday": 4,
+        "pair": 6,
+        "subject": "пип",
+        "classroom": "420",
+        "parity": "odd"
+      },
+      {
+        "group": "ТЭСМО 24-1П",
+        "weekday": 4,
+        "pair": 6,
         "subject": "пип",
         "classroom": "420",
         "parity": "even"
