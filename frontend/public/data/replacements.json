@@ -865,50 +865,6 @@
         "classroom": "",
         "is_cancel": false,
         "raw_pairs": ""
-      },
-      {
-        "group": "А 26-1",
-        "lesson_numbers": [
-          1
-        ],
-        "subject": "лит.",
-        "teacher": "Кизимова",
-        "classroom": "ДО",
-        "is_cancel": false,
-        "raw_pairs": "до"
-      },
-      {
-        "group": "Д 26-2",
-        "lesson_numbers": [
-          3
-        ],
-        "subject": "русск.",
-        "teacher": "Кизимова",
-        "classroom": "ДО",
-        "is_cancel": false,
-        "raw_pairs": "до"
-      },
-      {
-        "group": "Д 26-2",
-        "lesson_numbers": [
-          4
-        ],
-        "subject": "лит.",
-        "teacher": "Кизимова",
-        "classroom": "ДО",
-        "is_cancel": false,
-        "raw_pairs": "до"
-      },
-      {
-        "group": "Д 26-2",
-        "lesson_numbers": [
-          5
-        ],
-        "subject": "лит.",
-        "teacher": "Кизимова",
-        "classroom": "ДО",
-        "is_cancel": false,
-        "raw_pairs": "до"
       }
     ]
   },
@@ -1736,17 +1692,6 @@
         "classroom": "",
         "is_cancel": false,
         "raw_pairs": ""
-      },
-      {
-        "group": "ИС 25-1",
-        "lesson_numbers": [
-          1
-        ],
-        "subject": "оап",
-        "teacher": "Леликов",
-        "classroom": "ДО",
-        "is_cancel": false,
-        "raw_pairs": "до"
       }
     ]
   }
