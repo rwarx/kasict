@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-05T07:26:42.266771",
+  "updated_at": "2026-12-07T12:57:51.862494",
   "groups_count": 59,
   "replacement_dates": [
-    "2026-12-04",
     "2026-12-05",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "duties": [
     {
@@ -42,9 +42,9 @@
   "zamena_url": "https://kasict.ru/students/schedule/files/zamena1.htm",
   "parse_report": {
     "blocks_found": 3,
-    "rows_total": 154,
-    "cabinets_entries": 12,
+    "rows_total": 158,
     "duty_rows_skipped": 2,
+    "cabinets_entries": 9,
     "duty_rows_raw": 11,
     "duty_rows": 6,
     "duty_dates": [
@@ -65,9 +65,9 @@
     ],
     "blocks": 3,
     "rows_by_date": {
-      "2026-12-04": 80,
       "2026-12-05": 4,
-      "2026-12-07": 70
+      "2026-12-07": 70,
+      "2026-12-08": 84
     },
     "groups_fixed": 0,
     "groups_without_schedule": [
@@ -85,7 +85,7 @@
     "duty_groups_without_schedule": [
       "Э 24-1"
     ],
-    "synthesized_remote": 5,
+    "synthesized_remote": 2,
     "schedule": {
       "url": "https://kasict.ru/students/schedule/files/Raspisanie_2026-2027.htm",
       "groups": 59,
