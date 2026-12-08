@@ -1,10 +1,9 @@
 {
-  "updated_at": "2026-12-07T12:57:51.862494",
+  "updated_at": "2026-12-08T14:06:53.747805",
   "groups_count": 59,
   "replacement_dates": [
-    "2026-12-05",
-    "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "duties": [
     {
@@ -41,11 +40,10 @@
   "raspisanie_url": "https://kasict.ru/students/schedule/files/Raspisanie_2026-2027.htm",
   "zamena_url": "https://kasict.ru/students/schedule/files/zamena1.htm",
   "parse_report": {
-    "blocks_found": 3,
-    "rows_total": 158,
-    "duty_rows_skipped": 2,
-    "cabinets_entries": 9,
-    "duty_rows_raw": 11,
+    "blocks_found": 2,
+    "rows_total": 165,
+    "cabinets_entries": 8,
+    "duty_rows_raw": 12,
     "duty_rows": 6,
     "duty_dates": [
       "2026-12-01",
@@ -63,11 +61,10 @@
       "ТЭСМО 24-1П",
       "Э 24-1"
     ],
-    "blocks": 3,
+    "blocks": 2,
     "rows_by_date": {
-      "2026-12-05": 4,
-      "2026-12-07": 70,
-      "2026-12-08": 84
+      "2026-12-08": 84,
+      "2026-12-09": 81
     },
     "groups_fixed": 0,
     "groups_without_schedule": [
@@ -85,7 +82,7 @@
     "duty_groups_without_schedule": [
       "Э 24-1"
     ],
-    "synthesized_remote": 2,
+    "synthesized_remote": 1,
     "schedule": {
       "url": "https://kasict.ru/students/schedule/files/Raspisanie_2026-2027.htm",
       "groups": 59,
