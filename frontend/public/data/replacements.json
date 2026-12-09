@@ -1,942 +1,5 @@
 [
   {
-    "date": "2026-12-08",
-    "parity": "odd",
-    "day_word": "нечетный вторник",
-    "replacements": [
-      {
-        "group": "А 26-1",
-        "lesson_numbers": [
-          2
-        ],
-        "subject": "",
-        "teacher": "",
-        "classroom": "",
-        "is_cancel": true,
-        "raw_pairs": "2"
-      },
-      {
-        "group": "А 26-2",
-        "lesson_numbers": [
-          3,
-          4
-        ],
-        "subject": "ип",
-        "teacher": "Михеенко",
-        "classroom": "300",
-        "is_cancel": false,
-        "raw_pairs": "3,4"
-      },
-      {
-        "group": "СЗС 26-1",
-        "lesson_numbers": [
-          2
-        ],
-        "subject": "хим.",
-        "teacher": "Лобанева",
-        "classroom": "204",
-        "is_cancel": false,
-        "raw_pairs": "2"
-      },
-      {
-        "group": "СЗС 26-2",
-        "lesson_numbers": [
-          1
-        ],
-        "subject": "мат.",
-        "teacher": "Кириченко",
-        "classroom": "223",
-        "is_cancel": false,
-        "raw_pairs": "1"
-      },
-      {
-        "group": "СЗС 26-3",
-        "lesson_numbers": [
-          4
-        ],
-        "subject": "",
-        "teacher": "",
-        "classroom": "",
-        "is_cancel": true,
-        "raw_pairs": "4"
-      },
-      {
-        "group": "ПСК 26-1",
-        "lesson_numbers": [
-          2
-        ],
-        "subject": "лит.",
-        "teacher": "Кузнецова",
-        "classroom": "203",
-        "is_cancel": false,
-        "raw_pairs": "2"
-      },
-      {
-        "group": "РУПО 26-1",
-        "lesson_numbers": [
-          1,
-          2
-        ],
-        "subject": "ип",
-        "teacher": "Самородов",
-        "classroom": "400",
-        "is_cancel": false,
-        "raw_pairs": "1,2"
-      },
-      {
-        "group": "РУПО 26-1",
-        "lesson_numbers": [
-          3
-        ],
-        "subject": "ист.",
-        "teacher": "Харитонова",
-        "classroom": "420",
-        "is_cancel": false,
-        "raw_pairs": "3"
-      },
-      {
-        "group": "РУПО 26-1",
-        "lesson_numbers": [
-          5
-        ],
-        "subject": "",
-        "teacher": "",
-        "classroom": "",
-        "is_cancel": true,
-        "raw_pairs": "5"
-      },
-      {
-        "group": "РУПО 26-3",
-        "lesson_numbers": [
-          3
-        ],
-        "subject": "ист.",
-        "teacher": "Мельчакова",
-        "classroom": "212",
-        "is_cancel": false,
-        "raw_pairs": "3"
-      },
-      {
-        "group": "СП 26-1П",
-        "lesson_numbers": [
-          2
-        ],
-        "subject": "",
-        "teacher": "",
-        "classroom": "",
-        "is_cancel": true,
-        "raw_pairs": "2"
-      },
-      {
-        "group": "СП 26-1П",
-        "lesson_numbers": [
-          4,
-          5
-        ],
-        "subject": "ин.яз",
-        "teacher": "Карпова",
-        "classroom": "407",
-        "is_cancel": false,
-        "raw_pairs": "4,5"
-      },
-      {
-        "group": "СП 26-2П",
-        "lesson_numbers": [
-          2
-        ],
-        "subject": "лит.",
-        "teacher": "Кузнецова",
-        "classroom": "203",
-        "is_cancel": false,
-        "raw_pairs": "2"
-      },
-      {
-        "group": "ТЭСМО 26-1",
-        "lesson_numbers": [
-          4
-        ],
-        "subject": "хим.",
-        "teacher": "Баранова",
-        "classroom": "208",
-        "is_cancel": false,
-        "raw_pairs": "4"
-      },
-      {
-        "group": "ТЭСМО 26-2",
-        "lesson_numbers": [
-          3,
-          4
-        ],
-        "subject": "ип",
-        "teacher": "Максимова",
-        "classroom": "400",
-        "is_cancel": false,
-        "raw_pairs": "3,4"
-      },
-      {
-        "group": "Д 26-1",
-        "lesson_numbers": [
-          1,
-          2
-        ],
-        "subject": "ип",
-        "teacher": "Курликова",
-        "classroom": "300",
-        "is_cancel": false,
-        "raw_pairs": "1,2"
-      },
-      {
-        "group": "Д 26-1",
-        "lesson_numbers": [
-          3
-        ],
-        "subject": "",
-        "teacher": "",
-        "classroom": "",
-        "is_cancel": true,
-        "raw_pairs": "3"
-      },
-      {
-        "group": "Д 26-2",
-        "lesson_numbers": [
-          4
-        ],
-        "subject": "хим.",
-        "teacher": "Никонорова",
-        "classroom": "118",
-        "is_cancel": false,
-        "raw_pairs": "4"
-      },
-      {
-        "group": "ЭК 26-1",
-        "lesson_numbers": [
-          2
-        ],
-        "subject": "лит.",
-        "teacher": "Кизимова",
-        "classroom": "ДО",
-        "is_cancel": false,
-        "raw_pairs": "2"
-      },
-      {
-        "group": "ЭК 26-1",
-        "lesson_numbers": [
-          4
-        ],
-        "subject": "мат.",
-        "teacher": "Белокрылова",
-        "classroom": "423",
-        "is_cancel": false,
-        "raw_pairs": "4"
-      },
-      {
-        "group": "СЗС 25-1",
-        "lesson_numbers": [
-          2
-        ],
-        "subject": "пзс",
-        "teacher": "Кандиранда",
-        "classroom": "315",
-        "is_cancel": false,
-        "raw_pairs": "2"
-      },
-      {
-        "group": "СЗС 25-3",
-        "lesson_numbers": [
-          2
-        ],
-        "subject": "иг",
-        "teacher": "Матькова",
-        "classroom": "311",
-        "is_cancel": false,
-        "raw_pairs": "2"
-      },
-      {
-        "group": "СЗС 25-3",
-        "lesson_numbers": [
-          4
-        ],
-        "subject": "итпд",
-        "teacher": "Вострикова",
-        "classroom": "301",
-        "is_cancel": false,
-        "raw_pairs": "4"
-      },
-      {
-        "group": "СЗС 25-3",
-        "lesson_numbers": [
-          5,
-          6
-        ],
-        "subject": "",
-        "teacher": "",
-        "classroom": "",
-        "is_cancel": true,
-        "raw_pairs": "5,6"
-      },
-      {
-        "group": "СЗС 25-4",
-        "lesson_numbers": [
-          2
-        ],
-        "subject": "ин.яз",
-        "teacher": "Петруня",
-        "classroom": "404",
-        "is_cancel": false,
-        "raw_pairs": "2"
-      },
-      {
-        "group": "А 25-1",
-        "lesson_numbers": [
-          1,
-          2
-        ],
-        "subject": "",
-        "teacher": "",
-        "classroom": "",
-        "is_cancel": true,
-        "raw_pairs": "1,2"
-      },
-      {
-        "group": "А 25-1",
-        "lesson_numbers": [
-          5
-        ],
-        "subject": "тз",
-        "teacher": "Булычева",
-        "classroom": "304",
-        "is_cancel": false,
-        "raw_pairs": "5"
-      },
-      {
-        "group": "А 25-2",
-        "lesson_numbers": [
-          2
-        ],
-        "subject": "тз",
-        "teacher": "Булычева",
-        "classroom": "304",
-        "is_cancel": false,
-        "raw_pairs": "2"
-      },
-      {
-        "group": "Д 25-1",
-        "lesson_numbers": [
-          2
-        ],
-        "subject": "октод",
-        "teacher": "Рудых",
-        "classroom": "303",
-        "is_cancel": false,
-        "raw_pairs": "2"
-      },
-      {
-        "group": "Д 25-2",
-        "lesson_numbers": [
-          2
-        ],
-        "subject": "врпф",
-        "teacher": "Саблина",
-        "classroom": "217",
-        "is_cancel": false,
-        "raw_pairs": "2"
-      },
-      {
-        "group": "Д 25-3",
-        "lesson_numbers": [
-          5
-        ],
-        "subject": "иии",
-        "teacher": "Болянов",
-        "classroom": "400",
-        "is_cancel": false,
-        "raw_pairs": "5"
-      },
-      {
-        "group": "ТЭСМО 25-1П",
-        "lesson_numbers": [
-          1,
-          2
-        ],
-        "subject": "мат.",
-        "teacher": "Катаржина",
-        "classroom": "119",
-        "is_cancel": false,
-        "raw_pairs": "1,2"
-      },
-      {
-        "group": "ТЭСМО 25-1П",
-        "lesson_numbers": [
-          4,
-          5
-        ],
-        "subject": "",
-        "teacher": "",
-        "classroom": "",
-        "is_cancel": true,
-        "raw_pairs": "4,5"
-      },
-      {
-        "group": "ТЭСМО 25-2П",
-        "lesson_numbers": [
-          1
-        ],
-        "subject": "врпсл",
-        "teacher": "Вахрамеев",
-        "classroom": "ДО",
-        "is_cancel": false,
-        "raw_pairs": "1"
-      },
-      {
-        "group": "ТЭСМО 25-2П",
-        "lesson_numbers": [
-          3,
-          4
-        ],
-        "subject": "врпсв",
-        "teacher": "Сапожникова",
-        "classroom": "219",
-        "is_cancel": false,
-        "raw_pairs": "3,4"
-      },
-      {
-        "group": "ТЭСМО 25-2П",
-        "lesson_numbers": [
-          5
-        ],
-        "subject": "",
-        "teacher": "",
-        "classroom": "",
-        "is_cancel": true,
-        "raw_pairs": "5"
-      },
-      {
-        "group": "ИС 25-1",
-        "lesson_numbers": [
-          1
-        ],
-        "subject": "эвм",
-        "teacher": "Логинова",
-        "classroom": "403",
-        "is_cancel": false,
-        "raw_pairs": "1"
-      },
-      {
-        "group": "ИС 25-1",
-        "lesson_numbers": [
-          3
-        ],
-        "subject": "ин.яз",
-        "teacher": "Петруня",
-        "classroom": "404",
-        "is_cancel": false,
-        "raw_pairs": "3"
-      },
-      {
-        "group": "М 25-2П",
-        "lesson_numbers": [],
-        "subject": "УП 05.01",
-        "teacher": "Сергиченко",
-        "classroom": "маст. 101",
-        "is_cancel": false,
-        "raw_pairs": ""
-      },
-      {
-        "group": "СП 25-1П",
-        "lesson_numbers": [
-          2
-        ],
-        "subject": "мат.",
-        "teacher": "Николаев",
-        "classroom": "222",
-        "is_cancel": false,
-        "raw_pairs": "2"
-      },
-      {
-        "group": "СП 25-1П",
-        "lesson_numbers": [
-          3
-        ],
-        "subject": "ист. России",
-        "teacher": "Ушаков",
-        "classroom": "чит. зал",
-        "is_cancel": false,
-        "raw_pairs": "3"
-      },
-      {
-        "group": "СП 25-2П",
-        "lesson_numbers": [
-          1,
-          2
-        ],
-        "subject": "",
-        "teacher": "",
-        "classroom": "",
-        "is_cancel": true,
-        "raw_pairs": "1,2"
-      },
-      {
-        "group": "СП 25-2П",
-        "lesson_numbers": [
-          3
-        ],
-        "subject": "ист. России",
-        "teacher": "Ушаков",
-        "classroom": "чит. зал",
-        "is_cancel": false,
-        "raw_pairs": "3"
-      },
-      {
-        "group": "СП 25-2П",
-        "lesson_numbers": [
-          4,
-          5
-        ],
-        "subject": "мат.",
-        "teacher": "Николаев",
-        "classroom": "222",
-        "is_cancel": false,
-        "raw_pairs": "4,5"
-      },
-      {
-        "group": "Э 25-1",
-        "lesson_numbers": [
-          1,
-          2
-        ],
-        "subject": "",
-        "teacher": "",
-        "classroom": "",
-        "is_cancel": true,
-        "raw_pairs": "1,2"
-      },
-      {
-        "group": "Э 25-1",
-        "lesson_numbers": [
-          4
-        ],
-        "subject": "врп1",
-        "teacher": "Бибин",
-        "classroom": "417",
-        "is_cancel": false,
-        "raw_pairs": "4"
-      },
-      {
-        "group": "Э 25-1",
-        "lesson_numbers": [
-          5
-        ],
-        "subject": "врп2",
-        "teacher": "Старцева",
-        "classroom": "421",
-        "is_cancel": false,
-        "raw_pairs": "5"
-      },
-      {
-        "group": "Э 25-2",
-        "lesson_numbers": [
-          1
-        ],
-        "subject": "элт",
-        "teacher": "Плотникова",
-        "classroom": "416",
-        "is_cancel": false,
-        "raw_pairs": "1"
-      },
-      {
-        "group": "Э 25-2",
-        "lesson_numbers": [
-          2
-        ],
-        "subject": "ист. России",
-        "teacher": "Мельчакова",
-        "classroom": "212",
-        "is_cancel": false,
-        "raw_pairs": "2"
-      },
-      {
-        "group": "Э 25-2",
-        "lesson_numbers": [
-          3
-        ],
-        "subject": "мэс",
-        "teacher": "Старцева",
-        "classroom": "421",
-        "is_cancel": false,
-        "raw_pairs": "3"
-      },
-      {
-        "group": "Э 25-2",
-        "lesson_numbers": [
-          5
-        ],
-        "subject": "",
-        "teacher": "",
-        "classroom": "",
-        "is_cancel": true,
-        "raw_pairs": "5"
-      },
-      {
-        "group": "ЭК 25-1",
-        "lesson_numbers": [
-          1
-        ],
-        "subject": "по",
-        "teacher": "Харитонова",
-        "classroom": "420",
-        "is_cancel": false,
-        "raw_pairs": "1"
-      },
-      {
-        "group": "ЭК 25-1",
-        "lesson_numbers": [
-          2
-        ],
-        "subject": "ист. России",
-        "teacher": "Ушаков",
-        "classroom": "213",
-        "is_cancel": false,
-        "raw_pairs": "2"
-      },
-      {
-        "group": "ЭК 25-1",
-        "lesson_numbers": [
-          3
-        ],
-        "subject": "физ-ра",
-        "teacher": "Митькин",
-        "classroom": "002",
-        "is_cancel": false,
-        "raw_pairs": "3"
-      },
-      {
-        "group": "ЭК 25-1",
-        "lesson_numbers": [
-          4
-        ],
-        "subject": "",
-        "teacher": "",
-        "classroom": "",
-        "is_cancel": true,
-        "raw_pairs": "4"
-      },
-      {
-        "group": "СЗС 24-1",
-        "lesson_numbers": [
-          1
-        ],
-        "subject": "отпс1",
-        "teacher": "Старицкая",
-        "classroom": "319",
-        "is_cancel": false,
-        "raw_pairs": "1"
-      },
-      {
-        "group": "СЗС 24-1",
-        "lesson_numbers": [
-          3,
-          4
-        ],
-        "subject": "",
-        "teacher": "",
-        "classroom": "",
-        "is_cancel": true,
-        "raw_pairs": "3,4"
-      },
-      {
-        "group": "СЗС 24-2",
-        "lesson_numbers": [
-          3,
-          4
-        ],
-        "subject": "ог",
-        "teacher": "Мозговая",
-        "classroom": "маст. 207",
-        "is_cancel": false,
-        "raw_pairs": "3,4"
-      },
-      {
-        "group": "СЗС 24-3",
-        "lesson_numbers": [
-          1
-        ],
-        "subject": "",
-        "teacher": "",
-        "classroom": "",
-        "is_cancel": true,
-        "raw_pairs": "1"
-      },
-      {
-        "group": "СЗС 24-3",
-        "lesson_numbers": [
-          5,
-          6
-        ],
-        "subject": "тех.мех",
-        "teacher": "Плотникова",
-        "classroom": "416",
-        "is_cancel": false,
-        "raw_pairs": "5,6"
-      },
-      {
-        "group": "Д 24-1",
-        "lesson_numbers": [
-          2,
-          3
-        ],
-        "subject": "",
-        "teacher": "",
-        "classroom": "",
-        "is_cancel": true,
-        "raw_pairs": "2,3"
-      },
-      {
-        "group": "Д 24-1",
-        "lesson_numbers": [
-          5,
-          6
-        ],
-        "subject": "вдп",
-        "teacher": "Рудых",
-        "classroom": "303",
-        "is_cancel": false,
-        "raw_pairs": "5,6"
-      },
-      {
-        "group": "А 24-1",
-        "lesson_numbers": [],
-        "subject": "Производственная практика 19.10-20.12",
-        "teacher": "Булычева",
-        "classroom": "",
-        "is_cancel": false,
-        "raw_pairs": ""
-      },
-      {
-        "group": "Д 24-2",
-        "lesson_numbers": [
-          3
-        ],
-        "subject": "опкг",
-        "teacher": "Кулешова",
-        "classroom": "111",
-        "is_cancel": false,
-        "raw_pairs": "3"
-      },
-      {
-        "group": "ПСК 24-1",
-        "lesson_numbers": [],
-        "subject": "УП 05.02",
-        "teacher": "Сигарева",
-        "classroom": "318",
-        "is_cancel": false,
-        "raw_pairs": ""
-      },
-      {
-        "group": "ТЭСМО 24-2П",
-        "lesson_numbers": [],
-        "subject": "УП 01.01",
-        "teacher": "Вахрамеев",
-        "classroom": "114",
-        "is_cancel": false,
-        "raw_pairs": ""
-      },
-      {
-        "group": "ИС 24-3",
-        "lesson_numbers": [
-          4
-        ],
-        "subject": "ин.яз.",
-        "teacher": "Петруня",
-        "classroom": "404",
-        "is_cancel": false,
-        "raw_pairs": "4"
-      },
-      {
-        "group": "М 24-1П",
-        "lesson_numbers": [],
-        "subject": "Производственная практика 21.09-13.12",
-        "teacher": "Щетинина",
-        "classroom": "",
-        "is_cancel": false,
-        "raw_pairs": ""
-      },
-      {
-        "group": "СП 24-1П",
-        "lesson_numbers": [],
-        "subject": "УП 06.01",
-        "teacher": "Лапин",
-        "classroom": "маст.",
-        "is_cancel": false,
-        "raw_pairs": ""
-      },
-      {
-        "group": "Э 24-1",
-        "lesson_numbers": [],
-        "subject": "Производственная практика 14.09-13.12",
-        "teacher": "Старцева",
-        "classroom": "",
-        "is_cancel": false,
-        "raw_pairs": ""
-      },
-      {
-        "group": "Э 24-2",
-        "lesson_numbers": [],
-        "subject": "Производственная практика 14.09-13.12",
-        "teacher": "Старцева",
-        "classroom": "",
-        "is_cancel": false,
-        "raw_pairs": ""
-      },
-      {
-        "group": "СЗС 23-1",
-        "lesson_numbers": [
-          2
-        ],
-        "subject": "уд2",
-        "teacher": "Голубева",
-        "classroom": "320",
-        "is_cancel": false,
-        "raw_pairs": "2"
-      },
-      {
-        "group": "СЗС 23-2",
-        "lesson_numbers": [],
-        "subject": "УП 01.01",
-        "teacher": "Старицкая",
-        "classroom": "319",
-        "is_cancel": false,
-        "raw_pairs": ""
-      },
-      {
-        "group": "А 23-1",
-        "lesson_numbers": [],
-        "subject": "Производственная практика 14.09-20.12",
-        "teacher": "Булычева",
-        "classroom": "",
-        "is_cancel": false,
-        "raw_pairs": ""
-      },
-      {
-        "group": "А 23-2",
-        "lesson_numbers": [],
-        "subject": "Производственная практика 14.09-20.12",
-        "teacher": "Михеенко",
-        "classroom": "",
-        "is_cancel": false,
-        "raw_pairs": ""
-      },
-      {
-        "group": "Д 23-1",
-        "lesson_numbers": [
-          2
-        ],
-        "subject": "жоц",
-        "teacher": "Кабурнеева",
-        "classroom": "317",
-        "is_cancel": false,
-        "raw_pairs": "2"
-      },
-      {
-        "group": "Д 23-1",
-        "lesson_numbers": [
-          3,
-          4
-        ],
-        "subject": "",
-        "teacher": "",
-        "classroom": "",
-        "is_cancel": true,
-        "raw_pairs": "3,4"
-      },
-      {
-        "group": "Д 23-1",
-        "lesson_numbers": [
-          5,
-          6
-        ],
-        "subject": "оук",
-        "teacher": "Максимова",
-        "classroom": "ДО",
-        "is_cancel": false,
-        "raw_pairs": "5,6"
-      },
-      {
-        "group": "Д 23-2",
-        "lesson_numbers": [],
-        "subject": "УП 01.01",
-        "teacher": "Шарафутдинов",
-        "classroom": "401",
-        "is_cancel": false,
-        "raw_pairs": ""
-      },
-      {
-        "group": "ПСК 23-1",
-        "lesson_numbers": [
-          2,
-          3
-        ],
-        "subject": "",
-        "teacher": "",
-        "classroom": "",
-        "is_cancel": true,
-        "raw_pairs": "2,3"
-      },
-      {
-        "group": "ПСК 23-1",
-        "lesson_numbers": [
-          5,
-          6
-        ],
-        "subject": "тпнсик",
-        "teacher": "Сигарева",
-        "classroom": "318",
-        "is_cancel": false,
-        "raw_pairs": "5,6"
-      },
-      {
-        "group": "ТЭСМО 23-1",
-        "lesson_numbers": [],
-        "subject": "УП 03.01",
-        "teacher": "Лазарева",
-        "classroom": "312",
-        "is_cancel": false,
-        "raw_pairs": ""
-      },
-      {
-        "group": "ИБ 23-1",
-        "lesson_numbers": [
-          2,
-          3
-        ],
-        "subject": "врп",
-        "teacher": "Куранова",
-        "classroom": "415",
-        "is_cancel": false,
-        "raw_pairs": "2,3"
-      },
-      {
-        "group": "Э 23-1",
-        "lesson_numbers": [],
-        "subject": "Производственная практика 14.09-13.12",
-        "teacher": "Старцева",
-        "classroom": "",
-        "is_cancel": false,
-        "raw_pairs": ""
-      },
-      {
-        "group": "Д 24-2",
-        "lesson_numbers": [
-          1
-        ],
-        "subject": "октод",
-        "teacher": "Ряпосов",
-        "classroom": "ДО",
-        "is_cancel": false,
-        "raw_pairs": "до"
-      }
-    ]
-  },
-  {
     "date": "2026-12-09",
     "parity": "odd",
     "day_word": "нечетная среда",
@@ -1819,6 +882,1021 @@
         "classroom": "001",
         "is_cancel": false,
         "raw_pairs": "4"
+      },
+      {
+        "group": "ТЭСМО 23-1",
+        "lesson_numbers": [],
+        "subject": "УП 03.01",
+        "teacher": "Лазарева",
+        "classroom": "312",
+        "is_cancel": false,
+        "raw_pairs": ""
+      },
+      {
+        "group": "Э 23-1",
+        "lesson_numbers": [],
+        "subject": "Производственная практика 14.09-13.12",
+        "teacher": "Старцева",
+        "classroom": "",
+        "is_cancel": false,
+        "raw_pairs": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "parity": "odd",
+    "day_word": "нечетный четверг",
+    "replacements": [
+      {
+        "group": "А 26-1",
+        "lesson_numbers": [
+          3,
+          4
+        ],
+        "subject": "ип",
+        "teacher": "Булычева",
+        "classroom": "300",
+        "is_cancel": false,
+        "raw_pairs": "3,4"
+      },
+      {
+        "group": "А 26-2",
+        "lesson_numbers": [
+          1,
+          2
+        ],
+        "subject": "",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": true,
+        "raw_pairs": "1,2"
+      },
+      {
+        "group": "А 26-3",
+        "lesson_numbers": [
+          1
+        ],
+        "subject": "физ.",
+        "teacher": "Кузнецова",
+        "classroom": "412",
+        "is_cancel": false,
+        "raw_pairs": "1"
+      },
+      {
+        "group": "СЗС 26-1",
+        "lesson_numbers": [
+          3
+        ],
+        "subject": "мат.",
+        "teacher": "Белокрылова",
+        "classroom": "423",
+        "is_cancel": false,
+        "raw_pairs": "3"
+      },
+      {
+        "group": "ПСК 26-1",
+        "lesson_numbers": [
+          1,
+          2,
+          3
+        ],
+        "subject": "",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": true,
+        "raw_pairs": "1,2,3"
+      },
+      {
+        "group": "ПСК 26-1",
+        "lesson_numbers": [
+          5
+        ],
+        "subject": "обзр",
+        "teacher": "Федоренко",
+        "classroom": "008",
+        "is_cancel": false,
+        "raw_pairs": "5"
+      },
+      {
+        "group": "Э 26-1",
+        "lesson_numbers": [
+          4
+        ],
+        "subject": "инф.",
+        "teacher": "Владимирова",
+        "classroom": "218",
+        "is_cancel": false,
+        "raw_pairs": "4"
+      },
+      {
+        "group": "Э 26-2",
+        "lesson_numbers": [
+          2,
+          3
+        ],
+        "subject": "",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": true,
+        "raw_pairs": "2,3"
+      },
+      {
+        "group": "Э 26-2",
+        "lesson_numbers": [
+          5
+        ],
+        "subject": "хим.",
+        "teacher": "Никонорова",
+        "classroom": "118",
+        "is_cancel": false,
+        "raw_pairs": "5"
+      },
+      {
+        "group": "РУПО 26-1",
+        "lesson_numbers": [
+          2
+        ],
+        "subject": "обзр",
+        "teacher": "Лисьев",
+        "classroom": "011",
+        "is_cancel": false,
+        "raw_pairs": "2"
+      },
+      {
+        "group": "РУПО 26-2",
+        "lesson_numbers": [
+          1
+        ],
+        "subject": "мат.",
+        "teacher": "Белокрылова",
+        "classroom": "423",
+        "is_cancel": false,
+        "raw_pairs": "1"
+      },
+      {
+        "group": "РУПО 26-2",
+        "lesson_numbers": [
+          3
+        ],
+        "subject": "русск.",
+        "teacher": "Кизимова",
+        "classroom": "202",
+        "is_cancel": false,
+        "raw_pairs": "3"
+      },
+      {
+        "group": "РУПО 26-2",
+        "lesson_numbers": [
+          4
+        ],
+        "subject": "",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": true,
+        "raw_pairs": "4"
+      },
+      {
+        "group": "РУПО 26-3",
+        "lesson_numbers": [
+          2
+        ],
+        "subject": "мат.",
+        "teacher": "Белокрылова",
+        "classroom": "423",
+        "is_cancel": false,
+        "raw_pairs": "2"
+      },
+      {
+        "group": "СП 26-1П",
+        "lesson_numbers": [
+          5
+        ],
+        "subject": "физ.",
+        "teacher": "Кузнецова",
+        "classroom": "412",
+        "is_cancel": false,
+        "raw_pairs": "5"
+      },
+      {
+        "group": "СП 26-2П",
+        "lesson_numbers": [
+          1,
+          2
+        ],
+        "subject": "лит.",
+        "teacher": "Кузнецова",
+        "classroom": "203",
+        "is_cancel": false,
+        "raw_pairs": "1,2"
+      },
+      {
+        "group": "ТЭСМО 26-1",
+        "lesson_numbers": [
+          3,
+          4
+        ],
+        "subject": "ип",
+        "teacher": "Максимова",
+        "classroom": "400",
+        "is_cancel": false,
+        "raw_pairs": "3,4"
+      },
+      {
+        "group": "Д 26-1",
+        "lesson_numbers": [
+          3
+        ],
+        "subject": "инф.",
+        "teacher": "Титова",
+        "classroom": "214",
+        "is_cancel": false,
+        "raw_pairs": "3"
+      },
+      {
+        "group": "Д 26-1",
+        "lesson_numbers": [
+          5
+        ],
+        "subject": "",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": true,
+        "raw_pairs": "5"
+      },
+      {
+        "group": "Д 26-2",
+        "lesson_numbers": [
+          1,
+          2
+        ],
+        "subject": "ип",
+        "teacher": "Самородов",
+        "classroom": "300",
+        "is_cancel": false,
+        "raw_pairs": "1,2"
+      },
+      {
+        "group": "Д 26-2",
+        "lesson_numbers": [
+          4
+        ],
+        "subject": "физ.",
+        "teacher": "Кузнецова",
+        "classroom": "412",
+        "is_cancel": false,
+        "raw_pairs": "4"
+      },
+      {
+        "group": "Д 26-2",
+        "lesson_numbers": [
+          5
+        ],
+        "subject": "",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": true,
+        "raw_pairs": "5"
+      },
+      {
+        "group": "Д 26-3",
+        "lesson_numbers": [
+          1,
+          2
+        ],
+        "subject": "",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": true,
+        "raw_pairs": "1,2"
+      },
+      {
+        "group": "Д 26-3",
+        "lesson_numbers": [
+          4
+        ],
+        "subject": "общ.",
+        "teacher": "Курилова",
+        "classroom": "111",
+        "is_cancel": false,
+        "raw_pairs": "4"
+      },
+      {
+        "group": "ЭК 26-1",
+        "lesson_numbers": [
+          1,
+          2
+        ],
+        "subject": "ип",
+        "teacher": "Захарова",
+        "classroom": "400",
+        "is_cancel": false,
+        "raw_pairs": "1,2"
+      },
+      {
+        "group": "ЭК 26-1",
+        "lesson_numbers": [
+          3
+        ],
+        "subject": "",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": true,
+        "raw_pairs": "3"
+      },
+      {
+        "group": "СЗС 25-1",
+        "lesson_numbers": [
+          2,
+          3
+        ],
+        "subject": "элт",
+        "teacher": "Евсеев",
+        "classroom": "411",
+        "is_cancel": false,
+        "raw_pairs": "2,3"
+      },
+      {
+        "group": "СЗС 25-1",
+        "lesson_numbers": [
+          6
+        ],
+        "subject": "",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": true,
+        "raw_pairs": "6"
+      },
+      {
+        "group": "СЗС 25-3",
+        "lesson_numbers": [
+          1
+        ],
+        "subject": "элт",
+        "teacher": "Евсеев",
+        "classroom": "411",
+        "is_cancel": false,
+        "raw_pairs": "1"
+      },
+      {
+        "group": "СЗС 25-3",
+        "lesson_numbers": [
+          3,
+          4
+        ],
+        "subject": "итпд",
+        "teacher": "Вострикова",
+        "classroom": "418",
+        "is_cancel": false,
+        "raw_pairs": "3,4"
+      },
+      {
+        "group": "ССЗ 25-4",
+        "lesson_numbers": [
+          1,
+          2
+        ],
+        "subject": "",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": true,
+        "raw_pairs": "1,2"
+      },
+      {
+        "group": "СЗС 25-4",
+        "lesson_numbers": [
+          3
+        ],
+        "subject": "тех.мех.",
+        "teacher": "Плотникова",
+        "classroom": "416",
+        "is_cancel": false,
+        "raw_pairs": "3"
+      },
+      {
+        "group": "СЗС 25-4",
+        "lesson_numbers": [
+          4
+        ],
+        "subject": "ин.яз",
+        "teacher": "Петруня",
+        "classroom": "404",
+        "is_cancel": false,
+        "raw_pairs": "4"
+      },
+      {
+        "group": "А 25-1",
+        "lesson_numbers": [
+          2
+        ],
+        "subject": "",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": true,
+        "raw_pairs": "2"
+      },
+      {
+        "group": "А 25-1",
+        "lesson_numbers": [
+          3
+        ],
+        "subject": "",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": true,
+        "raw_pairs": "3"
+      },
+      {
+        "group": "А 25-1",
+        "lesson_numbers": [
+          5
+        ],
+        "subject": "врпф",
+        "teacher": "Саблина",
+        "classroom": "217",
+        "is_cancel": false,
+        "raw_pairs": "5"
+      },
+      {
+        "group": "А 25-2",
+        "lesson_numbers": [
+          2
+        ],
+        "subject": "эрг.",
+        "teacher": "Булычева",
+        "classroom": "304",
+        "is_cancel": false,
+        "raw_pairs": "2"
+      },
+      {
+        "group": "А 25-2",
+        "lesson_numbers": [
+          3
+        ],
+        "subject": "рж",
+        "teacher": "Болянов",
+        "classroom": "317",
+        "is_cancel": false,
+        "raw_pairs": "3"
+      },
+      {
+        "group": "Д 25-1",
+        "lesson_numbers": [
+          2,
+          3
+        ],
+        "subject": "",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": true,
+        "raw_pairs": "2,3"
+      },
+      {
+        "group": "Д 25-1",
+        "lesson_numbers": [
+          4
+        ],
+        "subject": "роп",
+        "teacher": "Болянов",
+        "classroom": "317",
+        "is_cancel": false,
+        "raw_pairs": "4"
+      },
+      {
+        "group": "Д 25-1",
+        "lesson_numbers": [
+          5,
+          6
+        ],
+        "subject": "дп",
+        "teacher": "Ряпосов",
+        "classroom": "310",
+        "is_cancel": false,
+        "raw_pairs": "5,6"
+      },
+      {
+        "group": "Д 25-2",
+        "lesson_numbers": [
+          2
+        ],
+        "subject": "",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": true,
+        "raw_pairs": "2"
+      },
+      {
+        "group": "Д 25-2",
+        "lesson_numbers": [
+          3
+        ],
+        "subject": "врпф",
+        "teacher": "Саблина",
+        "classroom": "217",
+        "is_cancel": false,
+        "raw_pairs": "3"
+      },
+      {
+        "group": "Д 25-3",
+        "lesson_numbers": [
+          1,
+          4,
+          5
+        ],
+        "subject": "",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": true,
+        "raw_pairs": "1,4,5"
+      },
+      {
+        "group": "ТЭСМО 25-1П",
+        "lesson_numbers": [],
+        "subject": "сессия",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": false,
+        "raw_pairs": ""
+      },
+      {
+        "group": "ТЭСМО 25-2П",
+        "lesson_numbers": [],
+        "subject": "сессия",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": false,
+        "raw_pairs": ""
+      },
+      {
+        "group": "ИС 25-1",
+        "lesson_numbers": [],
+        "subject": "сессия",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": false,
+        "raw_pairs": ""
+      },
+      {
+        "group": "ИС 25-2",
+        "lesson_numbers": [],
+        "subject": "сессия",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": false,
+        "raw_pairs": ""
+      },
+      {
+        "group": "М 25-1П",
+        "lesson_numbers": [
+          1
+        ],
+        "subject": "ист.",
+        "teacher": "Курилова",
+        "classroom": "ДО",
+        "is_cancel": false,
+        "raw_pairs": "1"
+      },
+      {
+        "group": "М 25-1П",
+        "lesson_numbers": [
+          2
+        ],
+        "subject": "ист.",
+        "teacher": "Курилова",
+        "classroom": "111",
+        "is_cancel": false,
+        "raw_pairs": "2"
+      },
+      {
+        "group": "М 25-1П",
+        "lesson_numbers": [
+          4
+        ],
+        "subject": "",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": true,
+        "raw_pairs": "4"
+      },
+      {
+        "group": "М 25-2П",
+        "lesson_numbers": [],
+        "subject": "УП 05.01",
+        "teacher": "Сергиченко",
+        "classroom": "маст. 101",
+        "is_cancel": false,
+        "raw_pairs": ""
+      },
+      {
+        "group": "СП 25-1П",
+        "lesson_numbers": [
+          3,
+          4
+        ],
+        "subject": "тср",
+        "teacher": "Сапожникова",
+        "classroom": "чит. зал",
+        "is_cancel": false,
+        "raw_pairs": "3,4"
+      },
+      {
+        "group": "СП 25-1П",
+        "lesson_numbers": [
+          5
+        ],
+        "subject": "физ.",
+        "teacher": "Зинченко",
+        "classroom": "223",
+        "is_cancel": false,
+        "raw_pairs": "5"
+      },
+      {
+        "group": "СП 25-2П",
+        "lesson_numbers": [
+          3,
+          4
+        ],
+        "subject": "тср",
+        "teacher": "Сапожникова",
+        "classroom": "чит. зал",
+        "is_cancel": false,
+        "raw_pairs": "3,4"
+      },
+      {
+        "group": "Э 25-1",
+        "lesson_numbers": [
+          1,
+          2,
+          3
+        ],
+        "subject": "",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": true,
+        "raw_pairs": "1,2,3"
+      },
+      {
+        "group": "Э 25-1",
+        "lesson_numbers": [
+          5
+        ],
+        "subject": "ист. России",
+        "teacher": "Мельчакова",
+        "classroom": "212",
+        "is_cancel": false,
+        "raw_pairs": "5"
+      },
+      {
+        "group": "Э 25-1",
+        "lesson_numbers": [
+          6
+        ],
+        "subject": "эи",
+        "teacher": "Плотникова",
+        "classroom": "416",
+        "is_cancel": false,
+        "raw_pairs": "6"
+      },
+      {
+        "group": "Э 25-2",
+        "lesson_numbers": [
+          1
+        ],
+        "subject": "эи",
+        "teacher": "Плотникова",
+        "classroom": "416",
+        "is_cancel": false,
+        "raw_pairs": "1"
+      },
+      {
+        "group": "Э 25-2",
+        "lesson_numbers": [
+          4
+        ],
+        "subject": "",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": true,
+        "raw_pairs": "4"
+      },
+      {
+        "group": "ЭК 25-1",
+        "lesson_numbers": [
+          3,
+          4
+        ],
+        "subject": "",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": true,
+        "raw_pairs": "3,4"
+      },
+      {
+        "group": "СЗС 24-1",
+        "lesson_numbers": [],
+        "subject": "сессия",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": false,
+        "raw_pairs": ""
+      },
+      {
+        "group": "СЗС 24-2",
+        "lesson_numbers": [],
+        "subject": "сессия",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": false,
+        "raw_pairs": ""
+      },
+      {
+        "group": "СЗС 24-3",
+        "lesson_numbers": [],
+        "subject": "сессия",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": false,
+        "raw_pairs": ""
+      },
+      {
+        "group": "А 24-1",
+        "lesson_numbers": [],
+        "subject": "Производственная практика 19.10-20.12",
+        "teacher": "Булычева",
+        "classroom": "",
+        "is_cancel": false,
+        "raw_pairs": ""
+      },
+      {
+        "group": "Д 24-1",
+        "lesson_numbers": [
+          1,
+          2
+        ],
+        "subject": "вдп",
+        "teacher": "Рудых",
+        "classroom": "303",
+        "is_cancel": false,
+        "raw_pairs": "1,2"
+      },
+      {
+        "group": "Д 24-1",
+        "lesson_numbers": [
+          3
+        ],
+        "subject": "октод",
+        "teacher": "Ряпосов",
+        "classroom": "310",
+        "is_cancel": false,
+        "raw_pairs": "3"
+      },
+      {
+        "group": "Д 24-2",
+        "lesson_numbers": [
+          3
+        ],
+        "subject": "врп",
+        "teacher": "Кабурнеева",
+        "classroom": "307",
+        "is_cancel": false,
+        "raw_pairs": "3"
+      },
+      {
+        "group": "Д 24-2",
+        "lesson_numbers": [
+          4
+        ],
+        "subject": "октод",
+        "teacher": "Ряпосов",
+        "classroom": "310",
+        "is_cancel": false,
+        "raw_pairs": "4"
+      },
+      {
+        "group": "Д 24-2",
+        "lesson_numbers": [
+          5
+        ],
+        "subject": "физ-ра",
+        "teacher": "Фомичев",
+        "classroom": "004",
+        "is_cancel": false,
+        "raw_pairs": "5"
+      },
+      {
+        "group": "ПСК 24-1",
+        "lesson_numbers": [],
+        "subject": "УП 05.02",
+        "teacher": "Сигарева",
+        "classroom": "318",
+        "is_cancel": false,
+        "raw_pairs": ""
+      },
+      {
+        "group": "ТЭСМО 24-2П",
+        "lesson_numbers": [],
+        "subject": "УП 01.01",
+        "teacher": "Вахрамеев",
+        "classroom": "114",
+        "is_cancel": false,
+        "raw_pairs": ""
+      },
+      {
+        "group": "ИС 24-2",
+        "lesson_numbers": [
+          1
+        ],
+        "subject": "",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": true,
+        "raw_pairs": "1"
+      },
+      {
+        "group": "ИС 24-2",
+        "lesson_numbers": [
+          2
+        ],
+        "subject": "ин.яз",
+        "teacher": "Петруня",
+        "classroom": "404",
+        "is_cancel": false,
+        "raw_pairs": "2"
+      },
+      {
+        "group": "ИС 24-2",
+        "lesson_numbers": [
+          3,
+          4
+        ],
+        "subject": "физ-ра",
+        "teacher": "Пастух",
+        "classroom": "225",
+        "is_cancel": false,
+        "raw_pairs": "3,4"
+      },
+      {
+        "group": "ИС 24-3",
+        "lesson_numbers": [
+          2
+        ],
+        "subject": "итпс",
+        "teacher": "Логинова",
+        "classroom": "403",
+        "is_cancel": false,
+        "raw_pairs": "2"
+      },
+      {
+        "group": "ИС 24-3",
+        "lesson_numbers": [
+          3
+        ],
+        "subject": "ин.яз",
+        "teacher": "Петруня",
+        "classroom": "404",
+        "is_cancel": false,
+        "raw_pairs": "3"
+      },
+      {
+        "group": "ИС 24-3",
+        "lesson_numbers": [
+          4
+        ],
+        "subject": "итпс",
+        "teacher": "Логинова",
+        "classroom": "403",
+        "is_cancel": false,
+        "raw_pairs": "4"
+      },
+      {
+        "group": "М 24-1П",
+        "lesson_numbers": [],
+        "subject": "Производственная практика 21.09-13.12",
+        "teacher": "Щетинина",
+        "classroom": "",
+        "is_cancel": false,
+        "raw_pairs": ""
+      },
+      {
+        "group": "СП 24-1П",
+        "lesson_numbers": [],
+        "subject": "УП 06.01",
+        "teacher": "Лапин",
+        "classroom": "маст.",
+        "is_cancel": false,
+        "raw_pairs": ""
+      },
+      {
+        "group": "Э 24-1",
+        "lesson_numbers": [],
+        "subject": "Производственная практика 14.09-13.12",
+        "teacher": "Старцева",
+        "classroom": "",
+        "is_cancel": false,
+        "raw_pairs": ""
+      },
+      {
+        "group": "Э 24-2",
+        "lesson_numbers": [],
+        "subject": "Производственная практика 14.09-13.12",
+        "teacher": "Старцева",
+        "classroom": "",
+        "is_cancel": false,
+        "raw_pairs": ""
+      },
+      {
+        "group": "СЗС 23-1",
+        "lesson_numbers": [
+          1,
+          2
+        ],
+        "subject": "ппр",
+        "teacher": "Голубева",
+        "classroom": "320",
+        "is_cancel": false,
+        "raw_pairs": "1,2"
+      },
+      {
+        "group": "СЗС 23-1",
+        "lesson_numbers": [
+          3,
+          4
+        ],
+        "subject": "рз",
+        "teacher": "Кандиранда",
+        "classroom": "315",
+        "is_cancel": false,
+        "raw_pairs": "3,4"
+      },
+      {
+        "group": "СЗС 23-2",
+        "lesson_numbers": [],
+        "subject": "УП 01.01",
+        "teacher": "Старицкая",
+        "classroom": "319",
+        "is_cancel": false,
+        "raw_pairs": ""
+      },
+      {
+        "group": "А 23-1",
+        "lesson_numbers": [],
+        "subject": "Производственная практика 14.09-20.12",
+        "teacher": "Булычева",
+        "classroom": "",
+        "is_cancel": false,
+        "raw_pairs": ""
+      },
+      {
+        "group": "А 23-2",
+        "lesson_numbers": [],
+        "subject": "Производственная практика 14.09-20.12",
+        "teacher": "Михеенко",
+        "classroom": "",
+        "is_cancel": false,
+        "raw_pairs": ""
+      },
+      {
+        "group": "Д 23-2",
+        "lesson_numbers": [],
+        "subject": "УП 01.01",
+        "teacher": "Шарафутдинов",
+        "classroom": "401",
+        "is_cancel": false,
+        "raw_pairs": ""
+      },
+      {
+        "group": "ПСК 23-1",
+        "lesson_numbers": [
+          2
+        ],
+        "subject": "",
+        "teacher": "",
+        "classroom": "",
+        "is_cancel": true,
+        "raw_pairs": "2"
+      },
+      {
+        "group": "ПСК 23-1",
+        "lesson_numbers": [
+          3,
+          4
+        ],
+        "subject": "физ-ра",
+        "teacher": "Фомичев",
+        "classroom": "004",
+        "is_cancel": false,
+        "raw_pairs": "3,4"
+      },
+      {
+        "group": "ПСК 23-1",
+        "lesson_numbers": [
+          6
+        ],
+        "subject": "тпнсик",
+        "teacher": "Сигарева",
+        "classroom": "318",
+        "is_cancel": false,
+        "raw_pairs": "6"
       },
       {
         "group": "ТЭСМО 23-1",
