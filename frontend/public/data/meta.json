@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09T12:30:32.318224",
+  "updated_at": "2026-12-10T18:46:54.816986",
   "groups_count": 59,
   "replacement_dates": [
-    "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ],
   "duties": [
     {
@@ -41,7 +41,7 @@
   "zamena_url": "https://kasict.ru/students/schedule/files/zamena1.htm",
   "parse_report": {
     "blocks_found": 2,
-    "rows_total": 174,
+    "rows_total": 186,
     "cabinets_entries": 3,
     "duty_rows_raw": 12,
     "duty_rows": 6,
@@ -63,8 +63,8 @@
     ],
     "blocks": 2,
     "rows_by_date": {
-      "2026-12-09": 81,
-      "2026-12-10": 93
+      "2026-12-10": 93,
+      "2026-12-11": 93
     },
     "groups_fixed": 0,
     "groups_without_schedule": [
@@ -73,7 +73,6 @@
       "А 24-1",
       "М 24-1П",
       "СП 24-1П",
-      "ССЗ 25-4",
       "ТЭСМО 23-1",
       "Э 23-1",
       "Э 24-1",
