@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T21:19:57.777592",
-  "groups_count": 0,
+  "updated_at": "2026-12-23T01:37:59.912669",
+  "groups_count": 32,
   "replacement_dates": [
     "2026-12-17",
     "2026-12-18"
@@ -37,7 +37,7 @@
       "time": "15:25-16:45"
     }
   ],
-  "raspisanie_url": "https://kasict.ru/students/schedule/files/Raspisanie_2025-2026.htm",
+  "raspisanie_url": "https://kasict.ru/students/schedule/files/Raspisanie_2026-2027.htm",
   "zamena_url": "https://kasict.ru/students/schedule/files/zamena1.htm",
   "parse_report": {
     "blocks_found": 2,
@@ -66,10 +66,54 @@
       "2026-12-17": 72,
       "2026-12-18": 77
     },
-    "groups_canonicalized": false,
+    "groups_fixed": 0,
+    "groups_without_schedule": [
+      "А 24-1",
+      "А 25-1",
+      "А 25-2",
+      "Д 23-1",
+      "Д 23-2",
+      "Д 24-1",
+      "Д 24-2",
+      "ИБ 23-1",
+      "ИС 24-2",
+      "ИС 24-3",
+      "ИС 25-1",
+      "ИС 25-2",
+      "М 25-1П",
+      "М 25-2П",
+      "ПСК 23-1",
+      "ПСК 25-1",
+      "СЗС 24-1",
+      "СЗС 24-2",
+      "СЗС 24-3",
+      "СЗС 25-1",
+      "СЗС 25-3",
+      "СЗС 25-4",
+      "СП 24-1П",
+      "СП 25-1П",
+      "СП 25-2П",
+      "ТЭСМО 24-1П",
+      "ТЭСМО 24-2П",
+      "ТЭСМО 25-1П",
+      "ТЭСМО 25-2П",
+      "Э 25-1",
+      "Э 25-2",
+      "ЭК 25-1"
+    ],
+    "duty_groups_fixed": 0,
+    "duty_groups_without_schedule": [
+      "Д 23-1",
+      "Д 24-2",
+      "ТЭСМО 24-1П",
+      "Э 24-1"
+    ],
+    "synthesized_remote": 3,
     "schedule": {
-      "url": "https://kasict.ru/students/schedule/files/Raspisanie_2025-2026.htm",
-      "error": "Client error '404 Not Found' for url 'https://kasict.ru/students/schedule/files/Raspisanie_2025-2026.htm'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+      "url": "https://kasict.ru/students/schedule/files/Raspisanie_2026-2027.htm",
+      "groups": 32,
+      "lesson_slots": 774,
+      "kept_old": "lesson slots dropped 1696 -> 774"
     }
   }
 }
