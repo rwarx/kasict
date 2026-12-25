@@ -752,17 +752,6 @@
         "classroom": "306",
         "is_cancel": false,
         "raw_pairs": "2"
-      },
-      {
-        "group": "М 26-1",
-        "lesson_numbers": [
-          3
-        ],
-        "subject": "хим.",
-        "teacher": "Баранова",
-        "classroom": "ДО",
-        "is_cancel": false,
-        "raw_pairs": "до"
       }
     ]
   },
@@ -1581,28 +1570,6 @@
         "classroom": "418",
         "is_cancel": false,
         "raw_pairs": "5,6"
-      },
-      {
-        "group": "РУПО 26-1",
-        "lesson_numbers": [
-          4
-        ],
-        "subject": "хим.",
-        "teacher": "Никонорова",
-        "classroom": "ДО",
-        "is_cancel": false,
-        "raw_pairs": "до"
-      },
-      {
-        "group": "РУПО 26-1",
-        "lesson_numbers": [
-          5
-        ],
-        "subject": "хим.",
-        "teacher": "Никонорова",
-        "classroom": "ДО",
-        "is_cancel": false,
-        "raw_pairs": "до"
       }
     ]
   }
